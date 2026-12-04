@@ -2,7 +2,7 @@
   "answer_sha256": "3671d0ebaf6c0ddeb2b1244fb1503f2e59156d83b15d8e88139e7395c9b4d990",
   "answer_type": "tag_set",
   "family": "F5",
-  "image_sha256": "bfe950988faf0f1268e494b4795ed5205c39be362432ba938e1b9994e521da7d",
+  "image_sha256": "94bc7a2bebf5826d07345db5da18ca369969875934a2b60a70bcd1c201de090f",
   "layout": "mimic",
   "ordinal": 156,
   "question_sha256": "35f4d18e3d516794ed4f002406a20e4c2089e34763170d5c0045d0b853241077",

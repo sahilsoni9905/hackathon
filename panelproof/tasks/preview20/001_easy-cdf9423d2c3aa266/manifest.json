@@ -579,16 +579,16 @@
           "bbox": [
             552,
             560,
-            604,
+            603,
             580
           ],
           "tag": "FV-316",
-          "text": "OPEN",
+          "text": "SHUT",
           "type": "state"
         }
       ],
       "tag": "FV-316",
-      "text": "FV-316 | OPEN",
+      "text": "FV-316 | SHUT",
       "type": "valve"
     },
     {
@@ -883,5 +883,5 @@
       "type": "pipe"
     }
   ],
-  "render_ms": 13.066
+  "render_ms": 16.235
 }

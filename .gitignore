@@ -4,3 +4,4 @@ __pycache__/
 .pytest_cache/
 tasks/_phash_pilot/
 tasks/_phash_pilot_ev/
+.env

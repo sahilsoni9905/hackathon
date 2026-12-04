@@ -212,3 +212,14 @@ def test_no_network_imports():
         assert "openai" not in src
         assert "requests" not in src
         assert "httpx" not in src
+
+
+def test_explicit_evidence_dir_is_honoured_even_if_missing(tmp_path: Path):
+    """Regression: an explicit evidence path that does not exist yet must not fall back to the project default."""
+    root = tmp_path / "tasks"
+    generate_batch(1, root, start_index=8100)
+    target = tmp_path / "new" / "deep" / "evidence"
+    summary = validate_batch(root, evidence_dir=target)
+    assert Path(summary["evidence_dir"]) == target
+    assert (target / "validation_report.json").is_file()
+    assert (target / "validation_report.md").is_file()

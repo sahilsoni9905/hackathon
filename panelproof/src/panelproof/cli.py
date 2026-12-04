@@ -221,7 +221,42 @@ def _cmd_validate(args: argparse.Namespace) -> int:
     return 1
 
 
+def _cmd_repro(args: argparse.Namespace) -> int:
+    """Regenerate the full set from the master seed in a temp folder and compare hashes with the committed set."""
+    import json
+    import tempfile
+
+    from .scale import generate_scale
+
+    committed = Path(args.tasks)
+    folders = sorted(p for p in committed.iterdir() if p.is_dir())
+    if not folders:
+        print(f"repro: no committed tasks under {committed}")
+        return 1
+    want_img = [json.loads((p / "meta.json").read_text(encoding="utf-8"))["image_sha256"] for p in folders]
+    want_q = [json.loads((p / "meta.json").read_text(encoding="utf-8"))["question_sha256"] for p in folders]
+    with tempfile.TemporaryDirectory() as tmp:
+        summary = generate_scale(Path(tmp) / "full", master_seed=MASTER_SEED, write=True, do_validate=False)
+    got_img, got_q = summary["task_hashes"], summary["question_hashes"]
+    img_ok = got_img == want_img
+    q_ok = got_q == want_q
+    matched = sum(1 for a, b in zip(got_img, want_img) if a == b)
+    print(f"repro: master seed {MASTER_SEED}, {len(got_img)} regenerated, {len(want_img)} committed")
+    print(f"repro: image hashes {matched}/{len(want_img)} identical in order")
+    print(f"repro: question hashes {'identical' if q_ok else 'DIFFER'}")
+    if img_ok and q_ok:
+        print("repro: GREEN")
+        return 0
+    print("repro: RED")
+    return 1
+
+
 def main(argv: list[str] | None = None) -> int:
+    import sys
+
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(prog="panelproof")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
@@ -272,6 +307,10 @@ def main(argv: list[str] | None = None) -> int:
     rp.add_argument("--evidence", type=str, default="evidence")
     rp.add_argument("--tasks", type=str, default="tasks/full")
     rp.set_defaults(func=_cmd_report)
+
+    rpo = sub.add_parser("repro", help="regenerate the 240-task set from the master seed and compare every hash")
+    rpo.add_argument("--tasks", type=str, default="tasks/full", help="committed task set to compare against")
+    rpo.set_defaults(func=_cmd_repro)
 
     va = sub.add_parser("validate", help="run validation suite V1–V8 on a task directory")
     va.add_argument("--tasks", type=str, default="tasks/gen", help="directory of task folders")

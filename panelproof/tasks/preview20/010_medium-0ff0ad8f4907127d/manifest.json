@@ -900,12 +900,12 @@
             319
           ],
           "tag": "FV-315",
-          "text": "OPEN",
+          "text": "SHUT",
           "type": "state"
         }
       ],
       "tag": "FV-315",
-      "text": "FV-315 | OPEN",
+      "text": "FV-315 | SHUT",
       "type": "valve"
     },
     {
@@ -1286,5 +1286,5 @@
       "type": "pipe"
     }
   ],
-  "render_ms": 17.671
+  "render_ms": 20.872
 }

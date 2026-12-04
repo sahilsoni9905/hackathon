@@ -489,12 +489,17 @@ def render_scene(scene: Scene) -> tuple[Image.Image, Manifest]:
 
 
 def image_sha256(img: Image.Image) -> str:
-    """Stable content hash of a PNG encoding of the image."""
-    import io
+    """Hash of the decoded pixels (mode, size and raw bytes).
 
-    buf = io.BytesIO()
-    img.save(buf, format="PNG", optimize=False)
-    return hashlib.sha256(buf.getvalue()).hexdigest()
+    Hashing the PNG file would tie the identity to the zlib build on each machine:
+    the same pixels can encode to different bytes on Windows and Linux. Pixels are
+    the thing the renderer controls, so they are what we hash.
+    """
+    img = img.convert("RGB") if img.mode != "RGB" else img
+    h = hashlib.sha256()
+    h.update(f"RGB:{img.size[0]}x{img.size[1]}:".encode("ascii"))
+    h.update(img.tobytes())
+    return h.hexdigest()
 
 
 def write_render(

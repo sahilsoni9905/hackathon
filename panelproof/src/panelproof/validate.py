@@ -277,11 +277,9 @@ def validate_batch(
 ) -> dict[str, Any]:
     """Validate every task folder under ``tasks_root``; write evidence reports."""
     root = Path(tasks_root)
+    # An explicit evidence_dir is always honoured, even if it does not exist yet.
+    # Only when none is given do we default to <project>/evidence next to tasks/.
     evidence_dir = Path(evidence_dir) if evidence_dir else root.parent.parent / "evidence"
-    # Prefer panelproof/evidence when tasks_root is panelproof/tasks/gen
-    if not evidence_dir.exists():
-        candidate = Path(__file__).resolve().parents[2] / "evidence"
-        evidence_dir = candidate
     evidence_dir.mkdir(parents=True, exist_ok=True)
 
     folders = sorted(p for p in root.iterdir() if p.is_dir() and (p / "meta.json").exists())

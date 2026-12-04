@@ -10,7 +10,7 @@ Plan: [../plan.md](../plan.md). Updated: Sat 5 Dec 2026.
 | 4 Validation suite | **DONE** | `make validate` on the 240-task set is GREEN; planted defects 100% caught |
 | 5 Generation at scale | **DONE** | 240 tasks, sample pack 24, variation report |
 | 6 Model evaluation | **HARNESS DONE — live numbers pending** | baselines + scorecard built; a real model and the human baseline still need to run |
-| 7 Packaging and submission | not started | |
+| 7 Packaging and submission | **PARTLY DONE — code and docs done; user items open** | Docker default command exits 0; repo, deck, video and portal remain |
 
 ## Phase 4 — done
 
@@ -70,7 +70,7 @@ Built and tested (no API key needed):
 | random (uniform over observed answers per family and type) | 12.5% | 8.9–17.3% |
 
 - [x] Human baseline sheet generated: `evidence/human/sheet.md` and `evidence/human/answers.json` (20 tasks, blank)
-- [x] Tests: `tests/test_eval.py` (44 tests); full suite 109 passing
+- [x] Tests: `tests/test_eval.py` (44 tests); full suite 110 passing
 
 Still open (needs your keys or your answers):
 
@@ -79,4 +79,28 @@ Still open (needs your keys or your answers):
 - [ ] Cost estimate with real prices (`--price-in` / `--price-out`) before the full run
 - [ ] Final `make report` once live runs are saved, so the scorecard contains real model numbers
 
-## Next: finish Phase 6 live runs, then Phase 7 — packaging and submission
+## Phase 7 — packaging and submission
+
+Done and verified (Windows, fresh venv, and Docker):
+
+- [x] `README.md` — quick start for PowerShell, bash and Docker; commands table; expected outputs
+- [x] `Dockerfile` (`python:3.12-slim`) and `.dockerignore`; default command runs tests, `repro` and `validate`. Exit 0
+- [x] `.env.example` (blank keys; keys are never committed); root `.gitignore` covers `.env`
+- [x] `docs/TECHNICAL.md` — method, validation, reproducibility, evaluation, tools, references, known limits, manual interventions
+- [x] `demo/VIDEO_SCRIPT.md` and `demo/SLIDE_OUTLINE.md`
+- [x] Image hash changed from PNG file bytes to decoded pixels after the first Docker `repro` failed on Linux (0/240). Every task, the review pack, the sample pack, the example batch and the baselines were regenerated
+- [x] Tests 110/110; `repro` 240/240 on Windows and in Docker; validation 240/240, kill rate 100%
+- [x] Secrets scan clean (no keys in the tree)
+
+Still open (needs you):
+
+- [ ] **Live model run** (Phase 6) — needs `OPENAI_API_KEY` or `ANTHROPIC_API_KEY` and a model id; the scorecard currently has baselines only
+- [ ] **Human baseline** — answer the 20 tasks in `evidence/human/answers.json`, then `eval --provider human` and `report`
+- [ ] **Deck** on the mandatory template (`demo/SLIDE_OUTLINE.md` is the content plan)
+- [ ] **2-minute demo video** (`demo/VIDEO_SCRIPT.md`)
+- [ ] **Public GitHub repo** — push the committed state and make it public; check the fresh clone runs
+- [ ] **Portal submission**
+- [ ] Commit the Phase 7 changes (not committed by the assistant)
+
+## Next: finish the Phase 6 live runs and the Phase 7 user items above
+

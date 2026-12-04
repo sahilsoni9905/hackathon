@@ -2,7 +2,7 @@
 
 - Master seed: `20261203`
 - Tasks: **240**
-- Wall clock: **121.5s**
+- Wall clock: **72.3s**
 - Generation attempts: **244**
 - Generation drops: **4** (1.6%)
 - Perceptual-hash minimum distance: **12** (threshold 12, 256 bits)
@@ -21,14 +21,14 @@
 
 Each axis below is a structural difference (behaviour, layout, or scale), not a colour or wording change.
 
-- **answer_type** — 5 distinct: integer, number_unit, tag, tag_set, yes_no
 - **family** — 6 distinct: F1, F2, F3, F4, F5, F6
 - **hops** — 4 distinct: conditional, multi, pair, single
-- **instrument_count** — 12 distinct: 10, 11, 12, 13, 14, 15, 16, 17 … (+4)
+- **answer_type** — 5 distinct: integer, number_unit, tag, tag_set, yes_no
 - **layout** — 2 distinct: grid, mimic
+- **instrument_count** — 12 distinct: 10, 11, 12, 13, 14, 15, 16, 17 … (+4)
 - **near_miss_count** — 4 distinct: 0, 1, 2, 3
-- **readout** — 2 distinct: hidden, visible
 - **scale_signature** — 135 distinct: %:0-100/5, %:0-100/5|bar:0-10/1, %:0-100/5|bar:0-10/1|bar:0-16/1, %:0-100/5|bar:0-10/1|bar:0-16/1|bar:0-25/1, %:0-100/5|bar:0-10/1|bar:0-16/1|bar:0-25/1|degC:0-150/5, %:0-100/5|bar:0-10/1|bar:0-16/1|bar:0-25/1|degC:0-150/5|m3/h:0-60/2, %:0-100/5|bar:0-10/1|bar:0-16/1|bar:0-25/1|degC:0-200/10, %:0-100/5|bar:0-10/1|bar:0-16/1|bar:0-25/1|m3/h:0-100/5 … (+127)
+- **readout** — 2 distinct: hidden, visible
 
 ## Diversity metrics
 

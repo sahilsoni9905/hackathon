@@ -444,16 +444,16 @@
           "bbox": [
             112,
             300,
-            164,
+            163,
             320
           ],
           "tag": "FV-372",
-          "text": "OPEN",
+          "text": "SHUT",
           "type": "state"
         }
       ],
       "tag": "FV-372",
-      "text": "FV-372 | OPEN",
+      "text": "FV-372 | SHUT",
       "type": "valve"
     },
     {
@@ -615,5 +615,5 @@
       "type": "pipe"
     }
   ],
-  "render_ms": 9.504
+  "render_ms": 12.108
 }
