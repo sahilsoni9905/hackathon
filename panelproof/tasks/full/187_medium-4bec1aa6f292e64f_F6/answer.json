@@ -1,0 +1,9 @@
+{
+  "answer": "yes",
+  "answer_type": "yes_no",
+  "family": "F6",
+  "params": {
+    "kind": "presence",
+    "query_tag": "FT-640"
+  }
+}

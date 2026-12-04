@@ -1,0 +1,11 @@
+{
+  "answer_type": "tag_set",
+  "family": "F2",
+  "question": "Which gauges are reading outside their painted tolerance band?",
+  "references": [
+    "FT-637",
+    "FT-673",
+    "PT-190",
+    "TT-548"
+  ]
+}

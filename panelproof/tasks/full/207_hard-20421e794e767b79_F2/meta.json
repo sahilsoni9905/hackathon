@@ -1,0 +1,21 @@
+{
+  "answer_sha256": "820cf289e8348ac5bd3c595a010df7f52b95071f95a6c6d6497b4379c1441896",
+  "answer_type": "tag_set",
+  "family": "F2",
+  "image_sha256": "e2f2838028858becdbd939745bc0287e7878c2dce61aed402e503aaa55435dc0",
+  "layout": "mimic",
+  "ordinal": 207,
+  "question_sha256": "0822809da4ff3436ec01cf84aeef168039dd4e66b4b8fc8b8b6087a201f20d33",
+  "references": [
+    "FT-637",
+    "FT-673",
+    "PT-190",
+    "TT-548"
+  ],
+  "scene_id": "hard-20421e794e767b79",
+  "schema_version": 1,
+  "seed": 2324453864032861049,
+  "show_readout": false,
+  "stream_index": 211,
+  "tier": "hard"
+}

@@ -1,0 +1,105 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 19,
+      "band_lo_ticks": 13,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "LT-226",
+      "unit": "%",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 7,
+      "band_lo_ticks": 1,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "LT-253",
+      "unit": "%",
+      "value_ticks": 13
+    },
+    {
+      "band_hi_ticks": 16,
+      "band_lo_ticks": 12,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "LT-260",
+      "unit": "%",
+      "value_ticks": 11
+    }
+  ],
+  "lamps": [
+    {
+      "color": "amber",
+      "slot": [
+        0,
+        3
+      ],
+      "tag": "XL-418"
+    },
+    {
+      "color": "green",
+      "slot": [
+        1,
+        3
+      ],
+      "tag": "XL-492"
+    }
+  ],
+  "layout": "grid",
+  "pipes": [
+    {
+      "gauges": [
+        "LT-253",
+        "LT-260"
+      ],
+      "valve": "FV-345"
+    },
+    {
+      "gauges": [
+        "LT-226"
+      ],
+      "valve": "FV-394"
+    }
+  ],
+  "rows": 2,
+  "scene_id": "easy-d0d11cd6da73cae2",
+  "schema_version": 1,
+  "seed": 15046839539135138530,
+  "show_readout": true,
+  "tier": "easy",
+  "valves": [
+    {
+      "slot": [
+        0,
+        2
+      ],
+      "state": "open",
+      "tag": "FV-345"
+    },
+    {
+      "slot": [
+        1,
+        2
+      ],
+      "state": "shut",
+      "tag": "FV-394"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "answer_type": "integer",
+  "family": "F3",
+  "question": "Count the red lamps on this panel.",
+  "references": [
+    "XL-423",
+    "XL-497"
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 6,
+      "band_lo_ticks": 2,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "FT-645",
+      "unit": "m3/h",
+      "value_ticks": 20
+    },
+    {
+      "band_hi_ticks": 16,
+      "band_lo_ticks": 3,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        1,
+        2
+      ],
+      "tag": "FT-654",
+      "unit": "m3/h",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 19,
+      "band_lo_ticks": 12,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        3
+      ],
+      "tag": "LT-242",
+      "unit": "%",
+      "value_ticks": 15
+    },
+    {
+      "band_hi_ticks": 12,
+      "band_lo_ticks": 5,
+      "hi": 16,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        2,
+        2
+      ],
+      "tag": "PT-100",
+      "unit": "bar",
+      "value_ticks": 5
+    },
+    {
+      "band_hi_ticks": 11,
+      "band_lo_ticks": 2,
+      "hi": 25,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        0,
+        2
+      ],
+      "tag": "PT-149",
+      "unit": "bar",
+      "value_ticks": 24
+    },
+    {
+      "band_hi_ticks": 8,
+      "band_lo_ticks": 3,
+      "hi": 25,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        2,
+        3
+      ],
+      "tag": "PT-196",
+      "unit": "bar",
+      "value_ticks": 19
+    }
+  ],
+  "lamps": [
+    {
+      "color": "red",
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "XL-415"
+    },
+    {
+      "color": "red",
+      "slot": [
+        2,
+        1
+      ],
+      "tag": "XL-463"
+    }
+  ],
+  "layout": "grid",
+  "pipes": [
+    {
+      "gauges": [
+        "PT-196"
+      ],
+      "valve": "FV-307"
+    },
+    {
+      "gauges": [
+        "PT-149"
+      ],
+      "valve": "FV-316"
+    }
+  ],
+  "rows": 3,
+  "scene_id": "medium-b393a435ee1f558f",
+  "schema_version": 1,
+  "seed": 12939866705900819855,
+  "show_readout": true,
+  "tier": "medium",
+  "valves": [
+    {
+      "slot": [
+        2,
+        0
+      ],
+      "state": "shut",
+      "tag": "FV-307"
+    },
+    {
+      "slot": [
+        1,
+        1
+      ],
+      "state": "open",
+      "tag": "FV-316"
+    }
+  ]
+}

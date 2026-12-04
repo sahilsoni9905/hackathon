@@ -1,0 +1,26 @@
+[
+  {
+    "family": "F6",
+    "reason": "family declined or F6 balance skip",
+    "stream_index": 47,
+    "tier": "medium"
+  },
+  {
+    "family": "F5",
+    "reason": "family declined or F6 balance skip",
+    "stream_index": 52,
+    "tier": "hard"
+  },
+  {
+    "family": "F5",
+    "reason": "family declined or F6 balance skip",
+    "stream_index": 118,
+    "tier": "medium"
+  },
+  {
+    "family": "F4",
+    "reason": "perceptual hash within 12",
+    "stream_index": 129,
+    "tier": "easy"
+  }
+]

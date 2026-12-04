@@ -1,0 +1,9 @@
+{
+  "answer_type": "integer",
+  "family": "F3",
+  "question": "How many red indicator lamps are lit?",
+  "references": [
+    "XL-426",
+    "XL-444"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "answer": "no",
+  "answer_type": "yes_no",
+  "family": "F6",
+  "params": {
+    "kind": "presence",
+    "query_tag": "PT-186"
+  }
+}

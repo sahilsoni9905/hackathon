@@ -1,0 +1,9 @@
+{
+  "answer_type": "tag_set",
+  "family": "F5",
+  "question": "FV-375 is shut. Which gauges on its line still read above zero?",
+  "references": [
+    "FV-375",
+    "LT-283"
+  ]
+}

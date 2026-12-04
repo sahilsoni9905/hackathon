@@ -1,0 +1,105 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 6,
+      "band_lo_ticks": 1,
+      "hi": 10,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        0,
+        2
+      ],
+      "tag": "PT-156",
+      "unit": "bar",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 8,
+      "band_lo_ticks": 6,
+      "hi": 10,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "PT-170",
+      "unit": "bar",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 26,
+      "band_lo_ticks": 19,
+      "hi": 150,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        2
+      ],
+      "tag": "TT-547",
+      "unit": "degC",
+      "value_ticks": 10
+    },
+    {
+      "band_hi_ticks": 11,
+      "band_lo_ticks": 1,
+      "hi": 200,
+      "lo": 0,
+      "minor": 10,
+      "slot": [
+        0,
+        3
+      ],
+      "tag": "TT-590",
+      "unit": "degC",
+      "value_ticks": 12
+    }
+  ],
+  "lamps": [
+    {
+      "color": "amber",
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "XL-406"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "XL-428"
+    }
+  ],
+  "layout": "grid",
+  "pipes": [
+    {
+      "gauges": [
+        "PT-156",
+        "TT-590"
+      ],
+      "valve": "FV-355"
+    }
+  ],
+  "rows": 2,
+  "scene_id": "easy-f129e384b2715313",
+  "schema_version": 1,
+  "seed": 17377670796254728979,
+  "show_readout": true,
+  "tier": "easy",
+  "valves": [
+    {
+      "slot": [
+        1,
+        3
+      ],
+      "state": "shut",
+      "tag": "FV-355"
+    }
+  ]
+}

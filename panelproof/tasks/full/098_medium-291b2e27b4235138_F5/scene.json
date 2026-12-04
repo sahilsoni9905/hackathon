@@ -1,0 +1,132 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 8,
+      "band_lo_ticks": 0,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "FT-669",
+      "unit": "m3/h",
+      "value_ticks": 12
+    },
+    {
+      "band_hi_ticks": 19,
+      "band_lo_ticks": 10,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        2,
+        1
+      ],
+      "tag": "FT-672",
+      "unit": "m3/h",
+      "value_ticks": 4
+    },
+    {
+      "band_hi_ticks": 17,
+      "band_lo_ticks": 5,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "FT-696",
+      "unit": "m3/h",
+      "value_ticks": 23
+    },
+    {
+      "band_hi_ticks": 15,
+      "band_lo_ticks": 8,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        3
+      ],
+      "tag": "LT-214",
+      "unit": "%",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 22,
+      "band_lo_ticks": 15,
+      "hi": 25,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        2,
+        2
+      ],
+      "tag": "PT-158",
+      "unit": "bar",
+      "value_ticks": 14
+    }
+  ],
+  "lamps": [
+    {
+      "color": "red",
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "XL-457"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        2,
+        3
+      ],
+      "tag": "XL-499"
+    }
+  ],
+  "layout": "mimic",
+  "pipes": [
+    {
+      "gauges": [
+        "PT-158"
+      ],
+      "valve": "FV-312"
+    },
+    {
+      "gauges": [
+        "FT-669"
+      ],
+      "valve": "FV-371"
+    }
+  ],
+  "rows": 3,
+  "scene_id": "medium-291b2e27b4235138",
+  "schema_version": 1,
+  "seed": 2962011927987048760,
+  "show_readout": true,
+  "tier": "medium",
+  "valves": [
+    {
+      "slot": [
+        1,
+        2
+      ],
+      "state": "shut",
+      "tag": "FV-312"
+    },
+    {
+      "slot": [
+        1,
+        1
+      ],
+      "state": "open",
+      "tag": "FV-371"
+    }
+  ]
+}

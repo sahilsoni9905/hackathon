@@ -1,0 +1,18 @@
+{
+  "answer_sha256": "8a29fa186da530792ae43cc83445b871c0d95c379f1ca6181d71828261c31fd8",
+  "answer_type": "integer",
+  "family": "F3",
+  "image_sha256": "b1e2acd26b028d7058b2aa4755ea418812472bd82acae3930ac4c276356f562d",
+  "layout": "grid",
+  "ordinal": 142,
+  "question_sha256": "44f84620de132358d0fdc6100ffdcd96bfaf1d6285e06664bde970f5f7fb9d9a",
+  "references": [
+    "XL-400"
+  ],
+  "scene_id": "easy-a15ab965e504a5e5",
+  "schema_version": 1,
+  "seed": 11626809235295479269,
+  "show_readout": true,
+  "stream_index": 146,
+  "tier": "easy"
+}

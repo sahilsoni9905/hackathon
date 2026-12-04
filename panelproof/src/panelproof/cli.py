@@ -39,7 +39,7 @@ def _cmd_gen(args: argparse.Namespace) -> int:
             dest = out_root / f"{i:03d}_{scene.scene_id}"
             meta = write_render(scene, dest)
             print(f"wrote {dest}  sha256={meta['image_sha256'][:16]}…  tier={tier}")
-        print(f"gen: {args.n} image folder(s) → {out_root}")
+        print(f"gen: {args.n} image folder(s) -> {out_root}")
         return 0
 
     start = args.index
@@ -52,10 +52,53 @@ def _cmd_gen(args: argparse.Namespace) -> int:
             f"wrote {m['path']}  family={m['family']}  tier={m['tier']}  "
             f"sha256={m['image_sha256'][:16]}…"
         )
-    print(f"gen: {len(written)} task(s) → {out_root}  families={families}")
+    print(f"gen: {len(written)} task(s) -> {out_root}  families={families}")
     if args.n >= 6 and len(families) < 6:
         print("WARNING: not all six families present in this batch")
         return 1
+    return 0
+
+
+def _cmd_scale(args: argparse.Namespace) -> int:
+    """Generate the quota-balanced task set, reports, and sample pack."""
+    from .scale import generate_scale
+
+    summary = generate_scale(
+        args.out,
+        master_seed=MASTER_SEED,
+        sample_root=args.sample,
+        evidence_dir=args.evidence,
+        write=True,
+        do_validate=not args.skip_validate,
+    )
+    print(
+        f"scale: {summary['tasks_total']} tasks, "
+        f"drop_rate={summary['drop_rate']:.1%}, "
+        f"elapsed={summary['elapsed_s']:.1f}s, "
+        f"phash_min={summary['phash_min_distance']}"
+    )
+    tiers = summary["tier_counts"]
+    families = summary["family_counts"]
+    print(f"scale: tiers={tiers}")
+    print(f"scale: families={families}")
+    val = summary.get("validation")
+    if val:
+        print(
+            f"validate: {val['tasks_passed']}/{summary['tasks_total']} passed, "
+            f"{val['tasks_dropped']} dropped, "
+            f"mutation_kill_rate={val['mutation_kill_rate']:.2%}"
+        )
+    if summary["sample_pack"]:
+        print(f"scale: sample pack {len(summary['sample_pack'])} -> {args.sample}")
+    print(f"evidence -> {args.evidence}")
+    if summary["problems"]:
+        print("scale: PROBLEMS")
+        for p in summary["problems"]:
+            print(f"  - {p}")
+        return 1
+    print("scale: GREEN")
+    if val and val["tasks_dropped"] == 0 and val["mutation_kill_rate"] >= 0.95:
+        print("validate: GREEN")
     return 0
 
 
@@ -71,7 +114,7 @@ def _cmd_validate(args: argparse.Namespace) -> int:
         f"validate: {passed}/{total} passed, {dropped} dropped, "
         f"mutation_kill_rate={kill:.2%}"
     )
-    print(f"evidence → {summary['evidence_dir']}")
+    print(f"evidence -> {summary['evidence_dir']}")
     if dropped:
         print("DROP LOG:")
         for d in summary["drop_log"]:
@@ -106,6 +149,13 @@ def main(argv: list[str] | None = None) -> int:
     gn.add_argument("--out", type=str, default="tasks/gen")
     gn.add_argument("--images-only", action="store_true")
     gn.set_defaults(func=_cmd_gen)
+
+    sca = sub.add_parser("scale", help="generate the 240-task set, variation report, and sample pack")
+    sca.add_argument("--out", type=str, default="tasks/full")
+    sca.add_argument("--sample", type=str, default="tasks/sample_pack")
+    sca.add_argument("--evidence", type=str, default="evidence")
+    sca.add_argument("--skip-validate", action="store_true")
+    sca.set_defaults(func=_cmd_scale)
 
     va = sub.add_parser("validate", help="run validation suite V1–V8 on a task directory")
     va.add_argument("--tasks", type=str, default="tasks/gen", help="directory of task folders")

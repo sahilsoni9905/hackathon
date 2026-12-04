@@ -1,0 +1,8 @@
+{
+  "answer": 2,
+  "answer_type": "integer",
+  "family": "F3",
+  "params": {
+    "kind": "valves_shut"
+  }
+}

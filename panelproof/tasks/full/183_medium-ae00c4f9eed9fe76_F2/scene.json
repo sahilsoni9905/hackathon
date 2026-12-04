@@ -1,0 +1,155 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 15,
+      "band_lo_ticks": 10,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "LT-215",
+      "unit": "%",
+      "value_ticks": 8
+    },
+    {
+      "band_hi_ticks": 15,
+      "band_lo_ticks": 6,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "LT-251",
+      "unit": "%",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 10,
+      "band_lo_ticks": 5,
+      "hi": 16,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        0,
+        3
+      ],
+      "tag": "PT-152",
+      "unit": "bar",
+      "value_ticks": 6
+    },
+    {
+      "band_hi_ticks": 16,
+      "band_lo_ticks": 6,
+      "hi": 25,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        2,
+        2
+      ],
+      "tag": "PT-166",
+      "unit": "bar",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 14,
+      "band_lo_ticks": 10,
+      "hi": 200,
+      "lo": 0,
+      "minor": 10,
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "TT-513",
+      "unit": "degC",
+      "value_ticks": 14
+    },
+    {
+      "band_hi_ticks": 18,
+      "band_lo_ticks": 4,
+      "hi": 150,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        2,
+        1
+      ],
+      "tag": "TT-572",
+      "unit": "degC",
+      "value_ticks": 20
+    }
+  ],
+  "lamps": [
+    {
+      "color": "green",
+      "slot": [
+        2,
+        3
+      ],
+      "tag": "XL-407"
+    },
+    {
+      "color": "red",
+      "slot": [
+        0,
+        2
+      ],
+      "tag": "XL-445"
+    },
+    {
+      "color": "red",
+      "slot": [
+        2,
+        0
+      ],
+      "tag": "XL-489"
+    }
+  ],
+  "layout": "mimic",
+  "pipes": [
+    {
+      "gauges": [
+        "LT-215",
+        "PT-152"
+      ],
+      "valve": "FV-309"
+    },
+    {
+      "gauges": [
+        "LT-251"
+      ],
+      "valve": "FV-346"
+    }
+  ],
+  "rows": 3,
+  "scene_id": "medium-ae00c4f9eed9fe76",
+  "schema_version": 1,
+  "seed": 12538237940332625526,
+  "show_readout": true,
+  "tier": "medium",
+  "valves": [
+    {
+      "slot": [
+        1,
+        0
+      ],
+      "state": "shut",
+      "tag": "FV-309"
+    },
+    {
+      "slot": [
+        1,
+        2
+      ],
+      "state": "open",
+      "tag": "FV-346"
+    }
+  ]
+}

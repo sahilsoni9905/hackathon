@@ -1,0 +1,162 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 14,
+      "band_lo_ticks": 4,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "LT-215",
+      "unit": "%",
+      "value_ticks": 12
+    },
+    {
+      "band_hi_ticks": 10,
+      "band_lo_ticks": 5,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "LT-251",
+      "unit": "%",
+      "value_ticks": 1
+    },
+    {
+      "band_hi_ticks": 8,
+      "band_lo_ticks": 1,
+      "hi": 25,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        2,
+        0
+      ],
+      "tag": "PT-128",
+      "unit": "bar",
+      "value_ticks": 13
+    },
+    {
+      "band_hi_ticks": 8,
+      "band_lo_ticks": 0,
+      "hi": 200,
+      "lo": 0,
+      "minor": 10,
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "TT-505",
+      "unit": "degC",
+      "value_ticks": 2
+    },
+    {
+      "band_hi_ticks": 18,
+      "band_lo_ticks": 8,
+      "hi": 150,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        2,
+        2
+      ],
+      "tag": "TT-547",
+      "unit": "degC",
+      "value_ticks": 15
+    },
+    {
+      "band_hi_ticks": 13,
+      "band_lo_ticks": 5,
+      "hi": 200,
+      "lo": 0,
+      "minor": 10,
+      "slot": [
+        1,
+        2
+      ],
+      "tag": "TT-573",
+      "unit": "degC",
+      "value_ticks": 12
+    }
+  ],
+  "lamps": [
+    {
+      "color": "red",
+      "slot": [
+        1,
+        3
+      ],
+      "tag": "XL-426"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "XL-475"
+    }
+  ],
+  "layout": "grid",
+  "pipes": [
+    {
+      "gauges": [
+        "LT-251",
+        "TT-573"
+      ],
+      "valve": "FV-357"
+    },
+    {
+      "gauges": [
+        "TT-547"
+      ],
+      "valve": "FV-374"
+    },
+    {
+      "gauges": [
+        "LT-215",
+        "TT-505"
+      ],
+      "valve": "FV-398"
+    }
+  ],
+  "rows": 3,
+  "scene_id": "medium-c9c8be422cb3f1f6",
+  "schema_version": 1,
+  "seed": 14540080588392755702,
+  "show_readout": true,
+  "tier": "medium",
+  "valves": [
+    {
+      "slot": [
+        0,
+        2
+      ],
+      "state": "shut",
+      "tag": "FV-357"
+    },
+    {
+      "slot": [
+        0,
+        3
+      ],
+      "state": "open",
+      "tag": "FV-374"
+    },
+    {
+      "slot": [
+        2,
+        1
+      ],
+      "state": "shut",
+      "tag": "FV-398"
+    }
+  ]
+}

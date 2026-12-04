@@ -1,0 +1,8 @@
+{
+  "answer_type": "yes_no",
+  "family": "F6",
+  "question": "Is tag FT-690 present among the instruments?",
+  "references": [
+    "FT-609"
+  ]
+}

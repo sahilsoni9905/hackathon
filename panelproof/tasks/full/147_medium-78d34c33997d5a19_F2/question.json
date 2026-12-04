@@ -1,0 +1,11 @@
+{
+  "answer_type": "tag_set",
+  "family": "F2",
+  "question": "List all instruments whose reading is outside the tolerance band.",
+  "references": [
+    "PT-135",
+    "PT-154",
+    "TT-558",
+    "TT-585"
+  ]
+}

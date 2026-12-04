@@ -1,0 +1,8 @@
+{
+  "answer_type": "integer",
+  "family": "F3",
+  "question": "How many lamps are amber?",
+  "references": [
+    "XL-400"
+  ]
+}

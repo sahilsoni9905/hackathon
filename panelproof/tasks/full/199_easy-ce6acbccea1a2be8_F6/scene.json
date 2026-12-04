@@ -1,0 +1,104 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 29,
+      "band_lo_ticks": 23,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        0,
+        2
+      ],
+      "tag": "FT-645",
+      "unit": "m3/h",
+      "value_ticks": 28
+    },
+    {
+      "band_hi_ticks": 13,
+      "band_lo_ticks": 4,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "LT-296",
+      "unit": "%",
+      "value_ticks": 12
+    },
+    {
+      "band_hi_ticks": 19,
+      "band_lo_ticks": 12,
+      "hi": 200,
+      "lo": 0,
+      "minor": 10,
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "TT-502",
+      "unit": "degC",
+      "value_ticks": 0
+    }
+  ],
+  "lamps": [
+    {
+      "color": "red",
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "XL-455"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "XL-489"
+    }
+  ],
+  "layout": "grid",
+  "pipes": [
+    {
+      "gauges": [
+        "LT-296"
+      ],
+      "valve": "FV-363"
+    },
+    {
+      "gauges": [
+        "TT-502"
+      ],
+      "valve": "FV-395"
+    }
+  ],
+  "rows": 2,
+  "scene_id": "easy-ce6acbccea1a2be8",
+  "schema_version": 1,
+  "seed": 14873924800305834984,
+  "show_readout": true,
+  "tier": "easy",
+  "valves": [
+    {
+      "slot": [
+        1,
+        2
+      ],
+      "state": "open",
+      "tag": "FV-363"
+    },
+    {
+      "slot": [
+        0,
+        3
+      ],
+      "state": "shut",
+      "tag": "FV-395"
+    }
+  ]
+}

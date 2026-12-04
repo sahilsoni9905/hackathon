@@ -1,0 +1,9 @@
+{
+  "answer_type": "yes_no",
+  "family": "F6",
+  "question": "Is there an instrument tagged PT-165 on this panel?",
+  "references": [
+    "PT-156",
+    "PT-165"
+  ]
+}

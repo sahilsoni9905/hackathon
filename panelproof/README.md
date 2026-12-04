@@ -6,10 +6,10 @@ Scene graph = single source of truth; image, question and answer are all derived
 ```
 pip install -e ".[dev]"
 python -m panelproof.cli scene --tier hard --index 0
-python -m panelproof.cli gen --n 30 --out tasks/gen   # full tasks (image + Q/A)
-python -m panelproof.cli validate --tasks tasks/gen   # V1–V8 suite
-make gen N=30
-make validate
+python -m panelproof.cli gen --n 30 --out tasks/gen   # small batch
+python -m panelproof.cli scale                      # 240 tasks + sample pack + reports
+python -m panelproof.cli validate --tasks tasks/full
+make all                                            # same as scale (generate + validate)
 python -m pytest -q
 ```
 

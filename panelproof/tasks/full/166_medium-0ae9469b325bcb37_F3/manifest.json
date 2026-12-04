@@ -1,0 +1,1083 @@
+{
+  "canvas": {
+    "height": 876,
+    "width": 936
+  },
+  "elements": [
+    {
+      "bbox": [
+        692,
+        592,
+        904,
+        844
+      ],
+      "needle_angle_deg": 135.0,
+      "parts": [
+        {
+          "bbox": [
+            726,
+            604,
+            870,
+            748
+          ],
+          "tag": "FT-651",
+          "text": "",
+          "type": "dial"
+        },
+        {
+          "bbox": [
+            755,
+            633,
+            802,
+            680
+          ],
+          "tag": "FT-651",
+          "text": "",
+          "type": "needle"
+        },
+        {
+          "bbox": [
+            788,
+            692,
+            822,
+            704
+          ],
+          "tag": "FT-651",
+          "text": "m3/h",
+          "type": "unit"
+        },
+        {
+          "bbox": [
+            763,
+            644,
+            770,
+            653
+          ],
+          "tag": "FT-651",
+          "text": "0",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            747,
+            682,
+            761,
+            691
+          ],
+          "tag": "FT-651",
+          "text": "20",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            771,
+            714,
+            785,
+            723
+          ],
+          "tag": "FT-651",
+          "text": "40",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            810,
+            714,
+            824,
+            723
+          ],
+          "tag": "FT-651",
+          "text": "60",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            834,
+            682,
+            848,
+            691
+          ],
+          "tag": "FT-651",
+          "text": "80",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            818,
+            644,
+            839,
+            653
+          ],
+          "tag": "FT-651",
+          "text": "100",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            770,
+            797,
+            826,
+            815
+          ],
+          "tag": "FT-651",
+          "text": "FT-651",
+          "type": "label"
+        },
+        {
+          "bbox": [
+            765,
+            818,
+            830,
+            840
+          ],
+          "tag": "FT-651",
+          "text": "0 m3/h",
+          "type": "readout"
+        }
+      ],
+      "tag": "FT-651",
+      "text": "FT-651 | 0 m3/h",
+      "type": "gauge"
+    },
+    {
+      "bbox": [
+        252,
+        592,
+        464,
+        844
+      ],
+      "needle_angle_deg": 337.5,
+      "parts": [
+        {
+          "bbox": [
+            286,
+            604,
+            430,
+            748
+          ],
+          "tag": "LT-248",
+          "text": "",
+          "type": "dial"
+        },
+        {
+          "bbox": [
+            354,
+            672,
+            411,
+            700
+          ],
+          "tag": "LT-248",
+          "text": "",
+          "type": "needle"
+        },
+        {
+          "bbox": [
+            348,
+            693,
+            358,
+            703
+          ],
+          "tag": "LT-248",
+          "text": "%",
+          "type": "unit"
+        },
+        {
+          "bbox": [
+            323,
+            644,
+            330,
+            653
+          ],
+          "tag": "LT-248",
+          "text": "0",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            307,
+            682,
+            321,
+            691
+          ],
+          "tag": "LT-248",
+          "text": "20",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            331,
+            714,
+            345,
+            723
+          ],
+          "tag": "LT-248",
+          "text": "40",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            370,
+            714,
+            384,
+            723
+          ],
+          "tag": "LT-248",
+          "text": "60",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            394,
+            682,
+            408,
+            691
+          ],
+          "tag": "LT-248",
+          "text": "80",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            378,
+            644,
+            399,
+            653
+          ],
+          "tag": "LT-248",
+          "text": "100",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            330,
+            797,
+            386,
+            815
+          ],
+          "tag": "LT-248",
+          "text": "LT-248",
+          "type": "label"
+        },
+        {
+          "bbox": [
+            335,
+            818,
+            380,
+            840
+          ],
+          "tag": "LT-248",
+          "text": "75 %",
+          "type": "readout"
+        }
+      ],
+      "tag": "LT-248",
+      "text": "LT-248 | 75 %",
+      "type": "gauge"
+    },
+    {
+      "bbox": [
+        692,
+        72,
+        904,
+        324
+      ],
+      "needle_angle_deg": 270.0,
+      "parts": [
+        {
+          "bbox": [
+            726,
+            84,
+            870,
+            228
+          ],
+          "tag": "LT-284",
+          "text": "",
+          "type": "dial"
+        },
+        {
+          "bbox": [
+            794,
+            152,
+            802,
+            214
+          ],
+          "tag": "LT-284",
+          "text": "",
+          "type": "needle"
+        },
+        {
+          "bbox": [
+            788,
+            173,
+            798,
+            183
+          ],
+          "tag": "LT-284",
+          "text": "%",
+          "type": "unit"
+        },
+        {
+          "bbox": [
+            763,
+            124,
+            770,
+            133
+          ],
+          "tag": "LT-284",
+          "text": "0",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            747,
+            162,
+            761,
+            171
+          ],
+          "tag": "LT-284",
+          "text": "20",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            771,
+            194,
+            785,
+            203
+          ],
+          "tag": "LT-284",
+          "text": "40",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            810,
+            194,
+            824,
+            203
+          ],
+          "tag": "LT-284",
+          "text": "60",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            834,
+            162,
+            848,
+            171
+          ],
+          "tag": "LT-284",
+          "text": "80",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            818,
+            124,
+            839,
+            133
+          ],
+          "tag": "LT-284",
+          "text": "100",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            770,
+            277,
+            826,
+            295
+          ],
+          "tag": "LT-284",
+          "text": "LT-284",
+          "type": "label"
+        },
+        {
+          "bbox": [
+            775,
+            298,
+            820,
+            320
+          ],
+          "tag": "LT-284",
+          "text": "50 %",
+          "type": "readout"
+        }
+      ],
+      "tag": "LT-284",
+      "text": "LT-284 | 50 %",
+      "type": "gauge"
+    },
+    {
+      "bbox": [
+        32,
+        592,
+        244,
+        844
+      ],
+      "needle_angle_deg": 11.25,
+      "parts": [
+        {
+          "bbox": [
+            66,
+            604,
+            210,
+            748
+          ],
+          "tag": "PT-174",
+          "text": "",
+          "type": "dial"
+        },
+        {
+          "bbox": [
+            134,
+            661,
+            194,
+            680
+          ],
+          "tag": "PT-174",
+          "text": "",
+          "type": "needle"
+        },
+        {
+          "bbox": [
+            128,
+            692,
+            149,
+            703
+          ],
+          "tag": "PT-174",
+          "text": "bar",
+          "type": "unit"
+        },
+        {
+          "bbox": [
+            103,
+            644,
+            110,
+            653
+          ],
+          "tag": "PT-174",
+          "text": "0",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            90,
+            679,
+            97,
+            688
+          ],
+          "tag": "PT-174",
+          "text": "3",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            110,
+            712,
+            117,
+            721
+          ],
+          "tag": "PT-174",
+          "text": "6",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            147,
+            717,
+            154,
+            726
+          ],
+          "tag": "PT-174",
+          "text": "9",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            171,
+            692,
+            185,
+            701
+          ],
+          "tag": "PT-174",
+          "text": "12",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            169,
+            654,
+            183,
+            663
+          ],
+          "tag": "PT-174",
+          "text": "15",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            109,
+            797,
+            166,
+            815
+          ],
+          "tag": "PT-174",
+          "text": "PT-174",
+          "type": "label"
+        },
+        {
+          "bbox": [
+            109,
+            818,
+            167,
+            840
+          ],
+          "tag": "PT-174",
+          "text": "14 bar",
+          "type": "readout"
+        }
+      ],
+      "tag": "PT-174",
+      "text": "PT-174 | 14 bar",
+      "type": "gauge"
+    },
+    {
+      "bbox": [
+        252,
+        72,
+        464,
+        324
+      ],
+      "needle_angle_deg": 310.5,
+      "parts": [
+        {
+          "bbox": [
+            286,
+            84,
+            430,
+            228
+          ],
+          "tag": "TT-551",
+          "text": "",
+          "type": "dial"
+        },
+        {
+          "bbox": [
+            354,
+            152,
+            397,
+            201
+          ],
+          "tag": "TT-551",
+          "text": "",
+          "type": "needle"
+        },
+        {
+          "bbox": [
+            348,
+            172,
+            380,
+            186
+          ],
+          "tag": "TT-551",
+          "text": "degC",
+          "type": "unit"
+        },
+        {
+          "bbox": [
+            323,
+            124,
+            330,
+            133
+          ],
+          "tag": "TT-551",
+          "text": "0",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            307,
+            162,
+            321,
+            171
+          ],
+          "tag": "TT-551",
+          "text": "40",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            331,
+            194,
+            345,
+            203
+          ],
+          "tag": "TT-551",
+          "text": "80",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            367,
+            194,
+            388,
+            203
+          ],
+          "tag": "TT-551",
+          "text": "120",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            390,
+            162,
+            411,
+            171
+          ],
+          "tag": "TT-551",
+          "text": "160",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            378,
+            124,
+            399,
+            133
+          ],
+          "tag": "TT-551",
+          "text": "200",
+          "type": "scale_number"
+        },
+        {
+          "bbox": [
+            329,
+            277,
+            386,
+            295
+          ],
+          "tag": "TT-551",
+          "text": "TT-551",
+          "type": "label"
+        },
+        {
+          "bbox": [
+            316,
+            298,
+            400,
+            320
+          ],
+          "tag": "TT-551",
+          "text": "130 degC",
+          "type": "readout"
+        }
+      ],
+      "tag": "TT-551",
+      "text": "TT-551 | 130 degC",
+      "type": "gauge"
+    },
+    {
+      "bbox": [
+        32,
+        332,
+        244,
+        584
+      ],
+      "needle_angle_deg": null,
+      "parts": [
+        {
+          "bbox": [
+            108,
+            410,
+            168,
+            470
+          ],
+          "tag": "FV-325",
+          "text": "",
+          "type": "glyph"
+        },
+        {
+          "bbox": [
+            110,
+            537,
+            166,
+            555
+          ],
+          "tag": "FV-325",
+          "text": "FV-325",
+          "type": "label"
+        },
+        {
+          "bbox": [
+            117,
+            563,
+            158,
+            579
+          ],
+          "tag": "FV-325",
+          "text": "SHUT",
+          "type": "state"
+        }
+      ],
+      "tag": "FV-325",
+      "text": "FV-325 | SHUT",
+      "type": "valve"
+    },
+    {
+      "bbox": [
+        472,
+        72,
+        684,
+        324
+      ],
+      "needle_angle_deg": null,
+      "parts": [
+        {
+          "bbox": [
+            548,
+            150,
+            608,
+            210
+          ],
+          "tag": "FV-359",
+          "text": "",
+          "type": "glyph"
+        },
+        {
+          "bbox": [
+            550,
+            277,
+            606,
+            295
+          ],
+          "tag": "FV-359",
+          "text": "FV-359",
+          "type": "label"
+        },
+        {
+          "bbox": [
+            557,
+            303,
+            598,
+            319
+          ],
+          "tag": "FV-359",
+          "text": "OPEN",
+          "type": "state"
+        }
+      ],
+      "tag": "FV-359",
+      "text": "FV-359 | OPEN",
+      "type": "valve"
+    },
+    {
+      "bbox": [
+        32,
+        72,
+        244,
+        324
+      ],
+      "needle_angle_deg": null,
+      "parts": [
+        {
+          "bbox": [
+            108,
+            150,
+            168,
+            210
+          ],
+          "tag": "FV-381",
+          "text": "",
+          "type": "glyph"
+        },
+        {
+          "bbox": [
+            110,
+            277,
+            166,
+            295
+          ],
+          "tag": "FV-381",
+          "text": "FV-381",
+          "type": "label"
+        },
+        {
+          "bbox": [
+            117,
+            303,
+            158,
+            319
+          ],
+          "tag": "FV-381",
+          "text": "OPEN",
+          "type": "state"
+        }
+      ],
+      "tag": "FV-381",
+      "text": "FV-381 | OPEN",
+      "type": "valve"
+    },
+    {
+      "bbox": [
+        692,
+        332,
+        904,
+        584
+      ],
+      "needle_angle_deg": null,
+      "parts": [
+        {
+          "bbox": [
+            772,
+            414,
+            824,
+            466
+          ],
+          "tag": "XL-456",
+          "text": "red",
+          "type": "glyph"
+        },
+        {
+          "bbox": [
+            770,
+            563,
+            826,
+            581
+          ],
+          "tag": "XL-456",
+          "text": "XL-456",
+          "type": "label"
+        }
+      ],
+      "tag": "XL-456",
+      "text": "XL-456 | red",
+      "type": "lamp"
+    },
+    {
+      "bbox": [
+        252,
+        332,
+        464,
+        584
+      ],
+      "needle_angle_deg": null,
+      "parts": [
+        {
+          "bbox": [
+            332,
+            414,
+            384,
+            466
+          ],
+          "tag": "XL-460",
+          "text": "amber",
+          "type": "glyph"
+        },
+        {
+          "bbox": [
+            330,
+            563,
+            386,
+            581
+          ],
+          "tag": "XL-460",
+          "text": "XL-460",
+          "type": "label"
+        }
+      ],
+      "tag": "XL-460",
+      "text": "XL-460 | amber",
+      "type": "lamp"
+    },
+    {
+      "bbox": [
+        11,
+        437,
+        361,
+        679
+      ],
+      "needle_angle_deg": null,
+      "parts": [
+        {
+          "bbox": [
+            11,
+            437,
+            141,
+            443
+          ],
+          "segment": 0,
+          "tag": "FV-325->LT-248",
+          "text": "",
+          "type": "pipe_segment"
+        },
+        {
+          "bbox": [
+            11,
+            437,
+            17,
+            679
+          ],
+          "segment": 1,
+          "tag": "FV-325->LT-248",
+          "text": "",
+          "type": "pipe_segment"
+        },
+        {
+          "bbox": [
+            11,
+            673,
+            361,
+            679
+          ],
+          "segment": 2,
+          "tag": "FV-325->LT-248",
+          "text": "",
+          "type": "pipe_segment"
+        },
+        {
+          "bbox": [
+            11,
+            437,
+            141,
+            443
+          ],
+          "segment": 0,
+          "tag": "FV-325->PT-174",
+          "text": "",
+          "type": "pipe_segment"
+        },
+        {
+          "bbox": [
+            11,
+            437,
+            17,
+            679
+          ],
+          "segment": 1,
+          "tag": "FV-325->PT-174",
+          "text": "",
+          "type": "pipe_segment"
+        },
+        {
+          "bbox": [
+            11,
+            673,
+            141,
+            679
+          ],
+          "segment": 2,
+          "tag": "FV-325->PT-174",
+          "text": "",
+          "type": "pipe_segment"
+        }
+      ],
+      "tag": "pipe:FV-325",
+      "text": "LT-248,PT-174",
+      "type": "pipe"
+    },
+    {
+      "bbox": [
+        11,
+        153,
+        581,
+        183
+      ],
+      "needle_angle_deg": null,
+      "parts": [
+        {
+          "bbox": [
+            11,
+            177,
+            581,
+            183
+          ],
+          "segment": 0,
+          "tag": "FV-359->TT-551",
+          "text": "",
+          "type": "pipe_segment"
+        },
+        {
+          "bbox": [
+            11,
+            153,
+            17,
+            183
+          ],
+          "segment": 1,
+          "tag": "FV-359->TT-551",
+          "text": "",
+          "type": "pipe_segment"
+        },
+        {
+          "bbox": [
+            11,
+            153,
+            361,
+            159
+          ],
+          "segment": 2,
+          "tag": "FV-359->TT-551",
+          "text": "",
+          "type": "pipe_segment"
+        }
+      ],
+      "tag": "pipe:FV-359",
+      "text": "TT-551",
+      "type": "pipe"
+    },
+    {
+      "bbox": [
+        11,
+        153,
+        801,
+        183
+      ],
+      "needle_angle_deg": null,
+      "parts": [
+        {
+          "bbox": [
+            11,
+            177,
+            141,
+            183
+          ],
+          "segment": 0,
+          "tag": "FV-381->LT-284",
+          "text": "",
+          "type": "pipe_segment"
+        },
+        {
+          "bbox": [
+            11,
+            153,
+            17,
+            183
+          ],
+          "segment": 1,
+          "tag": "FV-381->LT-284",
+          "text": "",
+          "type": "pipe_segment"
+        },
+        {
+          "bbox": [
+            11,
+            153,
+            801,
+            159
+          ],
+          "segment": 2,
+          "tag": "FV-381->LT-284",
+          "text": "",
+          "type": "pipe_segment"
+        }
+      ],
+      "tag": "pipe:FV-381",
+      "text": "LT-284",
+      "type": "pipe"
+    }
+  ],
+  "render_ms": 24.837
+}

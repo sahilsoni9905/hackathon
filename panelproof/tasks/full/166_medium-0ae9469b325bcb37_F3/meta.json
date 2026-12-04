@@ -1,0 +1,19 @@
+{
+  "answer_sha256": "f842c8ceffad181082cbd988c7841ed32c079f16a28df20cfc6ee763eff6da3f",
+  "answer_type": "integer",
+  "family": "F3",
+  "image_sha256": "4d1648e4edfedf3b4024abe7194d4b4362e92fa2181bc1a6d7ed5b918cbc2c53",
+  "layout": "grid",
+  "ordinal": 166,
+  "question_sha256": "a863646b757c48e2560bde00cd00c6c3e9df81f44fdf14aec812aca584440254",
+  "references": [
+    "XL-456",
+    "XL-460"
+  ],
+  "scene_id": "medium-0ae9469b325bcb37",
+  "schema_version": 1,
+  "seed": 786237242331614007,
+  "show_readout": true,
+  "stream_index": 170,
+  "tier": "medium"
+}

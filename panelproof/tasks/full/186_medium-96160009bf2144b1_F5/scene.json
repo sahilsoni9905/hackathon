@@ -1,0 +1,156 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 8,
+      "band_lo_ticks": 4,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "FT-677",
+      "unit": "m3/h",
+      "value_ticks": 8
+    },
+    {
+      "band_hi_ticks": 13,
+      "band_lo_ticks": 5,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "FT-688",
+      "unit": "m3/h",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 19,
+      "band_lo_ticks": 12,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        2,
+        0
+      ],
+      "tag": "LT-231",
+      "unit": "%",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 9,
+      "band_lo_ticks": 1,
+      "hi": 16,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        0,
+        3
+      ],
+      "tag": "PT-102",
+      "unit": "bar",
+      "value_ticks": 15
+    },
+    {
+      "band_hi_ticks": 10,
+      "band_lo_ticks": 6,
+      "hi": 16,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        1,
+        2
+      ],
+      "tag": "PT-120",
+      "unit": "bar",
+      "value_ticks": 4
+    },
+    {
+      "band_hi_ticks": 18,
+      "band_lo_ticks": 10,
+      "hi": 200,
+      "lo": 0,
+      "minor": 10,
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "TT-544",
+      "unit": "degC",
+      "value_ticks": 0
+    }
+  ],
+  "lamps": [
+    {
+      "color": "amber",
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "XL-405"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        1,
+        3
+      ],
+      "tag": "XL-444"
+    },
+    {
+      "color": "green",
+      "slot": [
+        0,
+        2
+      ],
+      "tag": "XL-451"
+    }
+  ],
+  "layout": "grid",
+  "pipes": [
+    {
+      "gauges": [
+        "LT-231",
+        "PT-102"
+      ],
+      "valve": "FV-308"
+    },
+    {
+      "gauges": [
+        "FT-677",
+        "FT-688"
+      ],
+      "valve": "FV-373"
+    }
+  ],
+  "rows": 3,
+  "scene_id": "medium-96160009bf2144b1",
+  "schema_version": 1,
+  "seed": 10814831597038159025,
+  "show_readout": true,
+  "tier": "medium",
+  "valves": [
+    {
+      "slot": [
+        2,
+        3
+      ],
+      "state": "shut",
+      "tag": "FV-308"
+    },
+    {
+      "slot": [
+        2,
+        1
+      ],
+      "state": "open",
+      "tag": "FV-373"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "answer_type": "number_unit",
+  "family": "F1",
+  "question": "Report the current reading of LT-227, including the unit.",
+  "references": [
+    "LT-227"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "answer_type": "tag_set",
+  "family": "F5",
+  "question": "Given that FV-320 is shut, which of its downstream gauges still show a reading above zero?",
+  "references": [
+    "FV-320",
+    "PT-143"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "answer_type": "number_unit",
+  "family": "F1",
+  "question": "Report the current reading of FT-697, including the unit.",
+  "references": [
+    "FT-697"
+  ]
+}

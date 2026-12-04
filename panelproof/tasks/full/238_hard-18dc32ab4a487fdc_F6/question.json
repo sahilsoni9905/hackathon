@@ -1,0 +1,9 @@
+{
+  "answer_type": "tag",
+  "family": "F6",
+  "question": "Compare LT-274 and LT-247: which one reads higher?",
+  "references": [
+    "LT-274",
+    "LT-247"
+  ]
+}

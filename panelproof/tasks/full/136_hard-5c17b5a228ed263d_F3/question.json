@@ -1,0 +1,11 @@
+{
+  "answer_type": "integer",
+  "family": "F3",
+  "question": "What is the number of valves in the shut state?",
+  "references": [
+    "FV-346",
+    "FV-359",
+    "FV-373",
+    "FV-381"
+  ]
+}

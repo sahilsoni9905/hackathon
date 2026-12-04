@@ -1,0 +1,9 @@
+{
+  "answer_type": "tag",
+  "family": "F4",
+  "question": "Which instrument sits directly left of FT-614?",
+  "references": [
+    "FT-614",
+    "TT-515"
+  ]
+}

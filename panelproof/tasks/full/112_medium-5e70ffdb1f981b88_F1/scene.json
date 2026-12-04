@@ -1,0 +1,170 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 16,
+      "band_lo_ticks": 11,
+      "hi": 25,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        2,
+        0
+      ],
+      "tag": "PT-130",
+      "unit": "bar",
+      "value_ticks": 3
+    },
+    {
+      "band_hi_ticks": 9,
+      "band_lo_ticks": 5,
+      "hi": 10,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        0,
+        2
+      ],
+      "tag": "PT-174",
+      "unit": "bar",
+      "value_ticks": 7
+    },
+    {
+      "band_hi_ticks": 23,
+      "band_lo_ticks": 8,
+      "hi": 150,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        2
+      ],
+      "tag": "TT-532",
+      "unit": "degC",
+      "value_ticks": 17
+    },
+    {
+      "band_hi_ticks": 7,
+      "band_lo_ticks": 1,
+      "hi": 200,
+      "lo": 0,
+      "minor": 10,
+      "slot": [
+        0,
+        3
+      ],
+      "tag": "TT-548",
+      "unit": "degC",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 21,
+      "band_lo_ticks": 6,
+      "hi": 150,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        2,
+        3
+      ],
+      "tag": "TT-566",
+      "unit": "degC",
+      "value_ticks": 9
+    },
+    {
+      "band_hi_ticks": 19,
+      "band_lo_ticks": 5,
+      "hi": 150,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        2,
+        1
+      ],
+      "tag": "TT-584",
+      "unit": "degC",
+      "value_ticks": 23
+    }
+  ],
+  "lamps": [
+    {
+      "color": "green",
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "XL-443"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "XL-451"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        2,
+        2
+      ],
+      "tag": "XL-497"
+    }
+  ],
+  "layout": "mimic",
+  "pipes": [
+    {
+      "gauges": [
+        "PT-130",
+        "TT-548"
+      ],
+      "valve": "FV-334"
+    },
+    {
+      "gauges": [
+        "TT-566",
+        "TT-584"
+      ],
+      "valve": "FV-365"
+    },
+    {
+      "gauges": [
+        "TT-532"
+      ],
+      "valve": "FV-393"
+    }
+  ],
+  "rows": 3,
+  "scene_id": "medium-5e70ffdb1f981b88",
+  "schema_version": 1,
+  "seed": 6805220353549802376,
+  "show_readout": true,
+  "tier": "medium",
+  "valves": [
+    {
+      "slot": [
+        1,
+        0
+      ],
+      "state": "shut",
+      "tag": "FV-334"
+    },
+    {
+      "slot": [
+        0,
+        1
+      ],
+      "state": "shut",
+      "tag": "FV-365"
+    },
+    {
+      "slot": [
+        1,
+        3
+      ],
+      "state": "open",
+      "tag": "FV-393"
+    }
+  ]
+}

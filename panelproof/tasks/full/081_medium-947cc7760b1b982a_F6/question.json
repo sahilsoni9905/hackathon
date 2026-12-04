@@ -1,0 +1,9 @@
+{
+  "answer_type": "yes_no",
+  "family": "F6",
+  "question": "Is tag LT-276 present among the instruments?",
+  "references": [
+    "LT-267",
+    "LT-276"
+  ]
+}

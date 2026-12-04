@@ -1,0 +1,104 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 26,
+      "band_lo_ticks": 18,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        0,
+        3
+      ],
+      "tag": "FT-637",
+      "unit": "m3/h",
+      "value_ticks": 21
+    },
+    {
+      "band_hi_ticks": 11,
+      "band_lo_ticks": 6,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        2
+      ],
+      "tag": "LT-206",
+      "unit": "%",
+      "value_ticks": 7
+    },
+    {
+      "band_hi_ticks": 17,
+      "band_lo_ticks": 10,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "LT-210",
+      "unit": "%",
+      "value_ticks": 9
+    },
+    {
+      "band_hi_ticks": 8,
+      "band_lo_ticks": 0,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        2
+      ],
+      "tag": "LT-297",
+      "unit": "%",
+      "value_ticks": 15
+    }
+  ],
+  "lamps": [
+    {
+      "color": "red",
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "XL-408"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "XL-467"
+    }
+  ],
+  "layout": "grid",
+  "pipes": [
+    {
+      "gauges": [
+        "LT-206"
+      ],
+      "valve": "FV-362"
+    }
+  ],
+  "rows": 2,
+  "scene_id": "easy-7e01713491795a2c",
+  "schema_version": 1,
+  "seed": 9079662794348517932,
+  "show_readout": true,
+  "tier": "easy",
+  "valves": [
+    {
+      "slot": [
+        0,
+        0
+      ],
+      "state": "shut",
+      "tag": "FV-362"
+    }
+  ]
+}

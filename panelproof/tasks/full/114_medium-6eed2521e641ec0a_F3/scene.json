@@ -1,0 +1,169 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 26,
+      "band_lo_ticks": 18,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "FT-600",
+      "unit": "m3/h",
+      "value_ticks": 8
+    },
+    {
+      "band_hi_ticks": 28,
+      "band_lo_ticks": 19,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        2,
+        3
+      ],
+      "tag": "FT-614",
+      "unit": "m3/h",
+      "value_ticks": 14
+    },
+    {
+      "band_hi_ticks": 5,
+      "band_lo_ticks": 1,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        2
+      ],
+      "tag": "FT-668",
+      "unit": "m3/h",
+      "value_ticks": 15
+    },
+    {
+      "band_hi_ticks": 25,
+      "band_lo_ticks": 12,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "FT-686",
+      "unit": "m3/h",
+      "value_ticks": 26
+    },
+    {
+      "band_hi_ticks": 9,
+      "band_lo_ticks": 7,
+      "hi": 10,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "PT-102",
+      "unit": "bar",
+      "value_ticks": 2
+    },
+    {
+      "band_hi_ticks": 26,
+      "band_lo_ticks": 16,
+      "hi": 150,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        2,
+        2
+      ],
+      "tag": "TT-503",
+      "unit": "degC",
+      "value_ticks": 12
+    }
+  ],
+  "lamps": [
+    {
+      "color": "red",
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "XL-461"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        2,
+        0
+      ],
+      "tag": "XL-474"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        1,
+        3
+      ],
+      "tag": "XL-496"
+    }
+  ],
+  "layout": "grid",
+  "pipes": [
+    {
+      "gauges": [
+        "FT-686"
+      ],
+      "valve": "FV-308"
+    },
+    {
+      "gauges": [
+        "FT-600",
+        "FT-614"
+      ],
+      "valve": "FV-315"
+    },
+    {
+      "gauges": [
+        "FT-668"
+      ],
+      "valve": "FV-389"
+    }
+  ],
+  "rows": 3,
+  "scene_id": "medium-6eed2521e641ec0a",
+  "schema_version": 1,
+  "seed": 7993085741179726858,
+  "show_readout": true,
+  "tier": "medium",
+  "valves": [
+    {
+      "slot": [
+        1,
+        2
+      ],
+      "state": "open",
+      "tag": "FV-308"
+    },
+    {
+      "slot": [
+        0,
+        3
+      ],
+      "state": "shut",
+      "tag": "FV-315"
+    },
+    {
+      "slot": [
+        2,
+        1
+      ],
+      "state": "open",
+      "tag": "FV-389"
+    }
+  ]
+}

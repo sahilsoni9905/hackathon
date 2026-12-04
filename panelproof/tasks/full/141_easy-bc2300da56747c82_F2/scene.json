@@ -1,0 +1,104 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 7,
+      "band_lo_ticks": 1,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "LT-200",
+      "unit": "%",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 7,
+      "band_lo_ticks": 2,
+      "hi": 25,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "PT-128",
+      "unit": "bar",
+      "value_ticks": 16
+    },
+    {
+      "band_hi_ticks": 17,
+      "band_lo_ticks": 8,
+      "hi": 200,
+      "lo": 0,
+      "minor": 10,
+      "slot": [
+        1,
+        3
+      ],
+      "tag": "TT-543",
+      "unit": "degC",
+      "value_ticks": 18
+    },
+    {
+      "band_hi_ticks": 19,
+      "band_lo_ticks": 13,
+      "hi": 200,
+      "lo": 0,
+      "minor": 10,
+      "slot": [
+        1,
+        2
+      ],
+      "tag": "TT-581",
+      "unit": "degC",
+      "value_ticks": 14
+    }
+  ],
+  "lamps": [
+    {
+      "color": "red",
+      "slot": [
+        0,
+        3
+      ],
+      "tag": "XL-442"
+    },
+    {
+      "color": "red",
+      "slot": [
+        0,
+        2
+      ],
+      "tag": "XL-470"
+    }
+  ],
+  "layout": "grid",
+  "pipes": [
+    {
+      "gauges": [
+        "TT-581"
+      ],
+      "valve": "FV-394"
+    }
+  ],
+  "rows": 2,
+  "scene_id": "easy-bc2300da56747c82",
+  "schema_version": 1,
+  "seed": 13556680241068670082,
+  "show_readout": true,
+  "tier": "easy",
+  "valves": [
+    {
+      "slot": [
+        1,
+        1
+      ],
+      "state": "shut",
+      "tag": "FV-394"
+    }
+  ]
+}

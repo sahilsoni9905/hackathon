@@ -11,7 +11,7 @@ import copy
 from dataclasses import dataclass
 from typing import Any
 
-from .oracle import recompute
+from .oracle import higher_gauge, recompute
 from .scene import Scene, validate_scene
 
 
@@ -176,13 +176,20 @@ def _mutants_for(scene: Scene, family: str, params: dict[str, Any]) -> list[tupl
                     sc.gauges[0].tag = query
                     out.append(("f6_plant_query_tag", sc))
         else:
+            # Compare engineering values, not tick indices. A near-miss pair can
+            # use two different minor steps (for example 5 degC and 10 degC), so
+            # swapping tick indices can leave the same gauge ahead.
             a, b = params["tag_a"], params["tag_b"]
-            sc = copy.deepcopy(scene)
-            ga, gb = sc.gauge(a), sc.gauge(b)
-            ga.value_ticks, gb.value_ticks = gb.value_ticks, ga.value_ticks
-            out.append(("f6_swap_readings", sc))
+            winner = higher_gauge(scene, a, b)
+            if winner in (a, b):
+                loser = b if winner == a else a
+                sc = copy.deepcopy(scene)
+                sc.gauge(winner).value_ticks = 0
+                sc.gauge(loser).value_ticks = sc.gauge(loser).n_ticks
+                out.append(("f6_flip_higher", sc))
             sc2 = copy.deepcopy(scene)
-            sc2.gauge(a).value_ticks = sc2.gauge(b).value_ticks
+            sc2.gauge(a).value_ticks = 0
+            sc2.gauge(b).value_ticks = 0
             out.append(("f6_force_tie", sc2))
 
     return out

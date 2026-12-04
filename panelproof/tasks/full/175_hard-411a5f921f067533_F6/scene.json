@@ -1,0 +1,184 @@
+{
+  "cols": 5,
+  "gauges": [
+    {
+      "band_hi_ticks": 10,
+      "band_lo_ticks": 0,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "FT-629",
+      "unit": "m3/h",
+      "value_ticks": 2
+    },
+    {
+      "band_hi_ticks": 17,
+      "band_lo_ticks": 11,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        0,
+        2
+      ],
+      "tag": "FT-637",
+      "unit": "m3/h",
+      "value_ticks": 17
+    },
+    {
+      "band_hi_ticks": 8,
+      "band_lo_ticks": 3,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        2,
+        0
+      ],
+      "tag": "FT-673",
+      "unit": "m3/h",
+      "value_ticks": 3
+    },
+    {
+      "band_hi_ticks": 26,
+      "band_lo_ticks": 13,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "FT-692",
+      "unit": "m3/h",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 2,
+      "band_lo_ticks": 0,
+      "hi": 10,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        2,
+        1
+      ],
+      "tag": "PT-104",
+      "unit": "bar",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 8,
+      "band_lo_ticks": 1,
+      "hi": 25,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        1,
+        2
+      ],
+      "tag": "PT-117",
+      "unit": "bar",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 5,
+      "band_lo_ticks": 2,
+      "hi": 10,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "PT-140",
+      "unit": "bar",
+      "value_ticks": 3
+    }
+  ],
+  "lamps": [
+    {
+      "color": "amber",
+      "slot": [
+        2,
+        2
+      ],
+      "tag": "XL-422"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        0,
+        4
+      ],
+      "tag": "XL-446"
+    },
+    {
+      "color": "red",
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "XL-460"
+    }
+  ],
+  "layout": "mimic",
+  "pipes": [
+    {
+      "gauges": [
+        "FT-637"
+      ],
+      "valve": "FV-337"
+    },
+    {
+      "gauges": [
+        "FT-692",
+        "PT-104"
+      ],
+      "valve": "FV-343"
+    },
+    {
+      "gauges": [
+        "FT-629",
+        "PT-140"
+      ],
+      "valve": "FV-379"
+    }
+  ],
+  "rows": 4,
+  "scene_id": "hard-411a5f921f067533",
+  "schema_version": 1,
+  "seed": 4691167043050173747,
+  "show_readout": true,
+  "tier": "hard",
+  "valves": [
+    {
+      "slot": [
+        3,
+        0
+      ],
+      "state": "open",
+      "tag": "FV-337"
+    },
+    {
+      "slot": [
+        2,
+        3
+      ],
+      "state": "shut",
+      "tag": "FV-343"
+    },
+    {
+      "slot": [
+        2,
+        4
+      ],
+      "state": "open",
+      "tag": "FV-379"
+    }
+  ]
+}

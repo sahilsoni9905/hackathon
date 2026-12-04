@@ -1,0 +1,10 @@
+{
+  "answer_type": "integer",
+  "family": "F3",
+  "question": "How many valves are shut?",
+  "references": [
+    "FV-317",
+    "FV-324",
+    "FV-361"
+  ]
+}

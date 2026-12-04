@@ -1,0 +1,155 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 18,
+      "band_lo_ticks": 10,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "FT-617",
+      "unit": "m3/h",
+      "value_ticks": 3
+    },
+    {
+      "band_hi_ticks": 12,
+      "band_lo_ticks": 6,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "FT-649",
+      "unit": "m3/h",
+      "value_ticks": 16
+    },
+    {
+      "band_hi_ticks": 22,
+      "band_lo_ticks": 11,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        2,
+        3
+      ],
+      "tag": "FT-694",
+      "unit": "m3/h",
+      "value_ticks": 27
+    },
+    {
+      "band_hi_ticks": 15,
+      "band_lo_ticks": 8,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        2,
+        0
+      ],
+      "tag": "LT-222",
+      "unit": "%",
+      "value_ticks": 6
+    },
+    {
+      "band_hi_ticks": 20,
+      "band_lo_ticks": 15,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "LT-285",
+      "unit": "%",
+      "value_ticks": 16
+    },
+    {
+      "band_hi_ticks": 14,
+      "band_lo_ticks": 0,
+      "hi": 150,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        3
+      ],
+      "tag": "TT-509",
+      "unit": "degC",
+      "value_ticks": 22
+    }
+  ],
+  "lamps": [
+    {
+      "color": "red",
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "XL-440"
+    },
+    {
+      "color": "red",
+      "slot": [
+        2,
+        1
+      ],
+      "tag": "XL-465"
+    },
+    {
+      "color": "red",
+      "slot": [
+        0,
+        3
+      ],
+      "tag": "XL-493"
+    }
+  ],
+  "layout": "mimic",
+  "pipes": [
+    {
+      "gauges": [
+        "FT-617",
+        "FT-694"
+      ],
+      "valve": "FV-327"
+    },
+    {
+      "gauges": [
+        "TT-509"
+      ],
+      "valve": "FV-341"
+    }
+  ],
+  "rows": 3,
+  "scene_id": "medium-68fef636f1434fc4",
+  "schema_version": 1,
+  "seed": 7565755139865399236,
+  "show_readout": true,
+  "tier": "medium",
+  "valves": [
+    {
+      "slot": [
+        0,
+        2
+      ],
+      "state": "shut",
+      "tag": "FV-327"
+    },
+    {
+      "slot": [
+        1,
+        2
+      ],
+      "state": "open",
+      "tag": "FV-341"
+    }
+  ]
+}

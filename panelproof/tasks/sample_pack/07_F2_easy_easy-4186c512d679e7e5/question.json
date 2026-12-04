@@ -1,0 +1,9 @@
+{
+  "answer_type": "tag_set",
+  "family": "F2",
+  "question": "Name every instrument outside its tolerance band.",
+  "references": [
+    "FT-617",
+    "TT-519"
+  ]
+}

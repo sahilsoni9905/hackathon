@@ -1,0 +1,148 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 10,
+      "band_lo_ticks": 2,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        2
+      ],
+      "tag": "LT-253",
+      "unit": "%",
+      "value_ticks": 8
+    },
+    {
+      "band_hi_ticks": 17,
+      "band_lo_ticks": 9,
+      "hi": 25,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        2,
+        1
+      ],
+      "tag": "PT-123",
+      "unit": "bar",
+      "value_ticks": 8
+    },
+    {
+      "band_hi_ticks": 7,
+      "band_lo_ticks": 1,
+      "hi": 16,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        0,
+        3
+      ],
+      "tag": "PT-132",
+      "unit": "bar",
+      "value_ticks": 5
+    },
+    {
+      "band_hi_ticks": 11,
+      "band_lo_ticks": 3,
+      "hi": 25,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "PT-166",
+      "unit": "bar",
+      "value_ticks": 20
+    },
+    {
+      "band_hi_ticks": 21,
+      "band_lo_ticks": 9,
+      "hi": 150,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "TT-561",
+      "unit": "degC",
+      "value_ticks": 7
+    },
+    {
+      "band_hi_ticks": 12,
+      "band_lo_ticks": 0,
+      "hi": 150,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "TT-587",
+      "unit": "degC",
+      "value_ticks": 21
+    }
+  ],
+  "lamps": [
+    {
+      "color": "red",
+      "slot": [
+        2,
+        2
+      ],
+      "tag": "XL-445"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        1,
+        3
+      ],
+      "tag": "XL-468"
+    }
+  ],
+  "layout": "mimic",
+  "pipes": [
+    {
+      "gauges": [
+        "LT-253",
+        "PT-166"
+      ],
+      "valve": "FV-336"
+    },
+    {
+      "gauges": [
+        "TT-561",
+        "TT-587"
+      ],
+      "valve": "FV-352"
+    }
+  ],
+  "rows": 3,
+  "scene_id": "medium-5c32e2df7605f7f6",
+  "schema_version": 1,
+  "seed": 6643621849710589942,
+  "show_readout": true,
+  "tier": "medium",
+  "valves": [
+    {
+      "slot": [
+        0,
+        1
+      ],
+      "state": "shut",
+      "tag": "FV-336"
+    },
+    {
+      "slot": [
+        2,
+        3
+      ],
+      "state": "shut",
+      "tag": "FV-352"
+    }
+  ]
+}

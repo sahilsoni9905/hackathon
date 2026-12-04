@@ -1,0 +1,10 @@
+{
+  "answer_type": "integer",
+  "family": "F3",
+  "question": "Count the shut valves on this panel.",
+  "references": [
+    "FV-357",
+    "FV-374",
+    "FV-398"
+  ]
+}

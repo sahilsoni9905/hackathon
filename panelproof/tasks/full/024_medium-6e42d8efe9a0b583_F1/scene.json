@@ -1,0 +1,155 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 13,
+      "band_lo_ticks": 9,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        2,
+        1
+      ],
+      "tag": "LT-251",
+      "unit": "%",
+      "value_ticks": 6
+    },
+    {
+      "band_hi_ticks": 7,
+      "band_lo_ticks": 1,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "LT-295",
+      "unit": "%",
+      "value_ticks": 12
+    },
+    {
+      "band_hi_ticks": 9,
+      "band_lo_ticks": 6,
+      "hi": 10,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "PT-114",
+      "unit": "bar",
+      "value_ticks": 9
+    },
+    {
+      "band_hi_ticks": 9,
+      "band_lo_ticks": 4,
+      "hi": 16,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        0,
+        3
+      ],
+      "tag": "PT-183",
+      "unit": "bar",
+      "value_ticks": 3
+    },
+    {
+      "band_hi_ticks": 10,
+      "band_lo_ticks": 0,
+      "hi": 200,
+      "lo": 0,
+      "minor": 10,
+      "slot": [
+        2,
+        3
+      ],
+      "tag": "TT-567",
+      "unit": "degC",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 13,
+      "band_lo_ticks": 5,
+      "hi": 200,
+      "lo": 0,
+      "minor": 10,
+      "slot": [
+        1,
+        2
+      ],
+      "tag": "TT-576",
+      "unit": "degC",
+      "value_ticks": 19
+    }
+  ],
+  "lamps": [
+    {
+      "color": "green",
+      "slot": [
+        1,
+        3
+      ],
+      "tag": "XL-414"
+    },
+    {
+      "color": "red",
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "XL-461"
+    },
+    {
+      "color": "green",
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "XL-490"
+    }
+  ],
+  "layout": "grid",
+  "pipes": [
+    {
+      "gauges": [
+        "LT-295",
+        "PT-183"
+      ],
+      "valve": "FV-325"
+    },
+    {
+      "gauges": [
+        "TT-567"
+      ],
+      "valve": "FV-386"
+    }
+  ],
+  "rows": 3,
+  "scene_id": "medium-6e42d8efe9a0b583",
+  "schema_version": 1,
+  "seed": 7945151217563383171,
+  "show_readout": true,
+  "tier": "medium",
+  "valves": [
+    {
+      "slot": [
+        0,
+        2
+      ],
+      "state": "shut",
+      "tag": "FV-325"
+    },
+    {
+      "slot": [
+        2,
+        0
+      ],
+      "state": "shut",
+      "tag": "FV-386"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "answer_type": "tag_set",
+  "family": "F5",
+  "question": "FV-307 is closed. List the gauges on its pipe that still read above zero.",
+  "references": [
+    "FV-307",
+    "FT-672"
+  ]
+}

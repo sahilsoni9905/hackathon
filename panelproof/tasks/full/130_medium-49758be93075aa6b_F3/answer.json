@@ -1,0 +1,9 @@
+{
+  "answer": 2,
+  "answer_type": "integer",
+  "family": "F3",
+  "params": {
+    "color": "amber",
+    "kind": "lamps_color"
+  }
+}

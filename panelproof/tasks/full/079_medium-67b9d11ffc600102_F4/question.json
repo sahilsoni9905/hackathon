@@ -1,0 +1,9 @@
+{
+  "answer_type": "tag",
+  "family": "F4",
+  "question": "Which instrument sits directly above of PT-127?",
+  "references": [
+    "PT-127",
+    "PT-100"
+  ]
+}

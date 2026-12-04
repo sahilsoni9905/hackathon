@@ -1,0 +1,9 @@
+{
+  "answer_type": "yes_no",
+  "family": "F6",
+  "question": "Does this panel include an instrument with tag TT-524?",
+  "references": [
+    "TT-542",
+    "TT-524"
+  ]
+}

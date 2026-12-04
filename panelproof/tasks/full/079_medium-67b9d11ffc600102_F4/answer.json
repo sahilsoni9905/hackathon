@@ -1,0 +1,9 @@
+{
+  "answer": "PT-100",
+  "answer_type": "tag",
+  "family": "F4",
+  "params": {
+    "direction": "above",
+    "tag": "PT-127"
+  }
+}

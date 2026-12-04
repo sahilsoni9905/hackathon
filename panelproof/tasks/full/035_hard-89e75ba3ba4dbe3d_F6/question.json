@@ -1,0 +1,9 @@
+{
+  "answer_type": "tag",
+  "family": "F6",
+  "question": "Which of FT-675 and FT-657 reads higher?",
+  "references": [
+    "FT-675",
+    "FT-657"
+  ]
+}

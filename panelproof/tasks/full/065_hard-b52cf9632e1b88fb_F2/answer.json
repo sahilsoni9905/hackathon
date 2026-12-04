@@ -1,0 +1,14 @@
+{
+  "answer": [
+    "FT-642",
+    "FT-671",
+    "LT-232",
+    "PT-117",
+    "PT-129",
+    "PT-171",
+    "PT-192"
+  ],
+  "answer_type": "tag_set",
+  "family": "F2",
+  "params": {}
+}

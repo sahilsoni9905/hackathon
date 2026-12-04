@@ -1,0 +1,133 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 17,
+      "band_lo_ticks": 11,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        2,
+        1
+      ],
+      "tag": "FT-638",
+      "unit": "m3/h",
+      "value_ticks": 5
+    },
+    {
+      "band_hi_ticks": 28,
+      "band_lo_ticks": 13,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        2,
+        0
+      ],
+      "tag": "FT-669",
+      "unit": "m3/h",
+      "value_ticks": 18
+    },
+    {
+      "band_hi_ticks": 18,
+      "band_lo_ticks": 9,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "LT-223",
+      "unit": "%",
+      "value_ticks": 19
+    },
+    {
+      "band_hi_ticks": 15,
+      "band_lo_ticks": 9,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        2,
+        3
+      ],
+      "tag": "LT-232",
+      "unit": "%",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 20,
+      "band_lo_ticks": 11,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "LT-275",
+      "unit": "%",
+      "value_ticks": 9
+    }
+  ],
+  "lamps": [
+    {
+      "color": "red",
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "XL-405"
+    },
+    {
+      "color": "red",
+      "slot": [
+        0,
+        3
+      ],
+      "tag": "XL-422"
+    }
+  ],
+  "layout": "mimic",
+  "pipes": [
+    {
+      "gauges": [
+        "FT-638",
+        "LT-223"
+      ],
+      "valve": "FV-319"
+    },
+    {
+      "gauges": [
+        "LT-275"
+      ],
+      "valve": "FV-388"
+    }
+  ],
+  "rows": 3,
+  "scene_id": "medium-fa7d0a10d938b063",
+  "schema_version": 1,
+  "seed": 18049593949050941539,
+  "show_readout": true,
+  "tier": "medium",
+  "valves": [
+    {
+      "slot": [
+        0,
+        2
+      ],
+      "state": "shut",
+      "tag": "FV-319"
+    },
+    {
+      "slot": [
+        1,
+        0
+      ],
+      "state": "open",
+      "tag": "FV-388"
+    }
+  ]
+}

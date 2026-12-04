@@ -1,0 +1,120 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 27,
+      "band_lo_ticks": 14,
+      "hi": 60,
+      "lo": 0,
+      "minor": 2,
+      "slot": [
+        0,
+        3
+      ],
+      "tag": "FT-611",
+      "unit": "m3/h",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 15,
+      "band_lo_ticks": 8,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "LT-223",
+      "unit": "%",
+      "value_ticks": 2
+    },
+    {
+      "band_hi_ticks": 10,
+      "band_lo_ticks": 5,
+      "hi": 16,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "PT-118",
+      "unit": "bar",
+      "value_ticks": 7
+    },
+    {
+      "band_hi_ticks": 13,
+      "band_lo_ticks": 1,
+      "hi": 150,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "TT-559",
+      "unit": "degC",
+      "value_ticks": 16
+    }
+  ],
+  "lamps": [
+    {
+      "color": "green",
+      "slot": [
+        0,
+        2
+      ],
+      "tag": "XL-411"
+    },
+    {
+      "color": "red",
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "XL-473"
+    }
+  ],
+  "layout": "grid",
+  "pipes": [
+    {
+      "gauges": [
+        "LT-223",
+        "PT-118"
+      ],
+      "valve": "FV-342"
+    },
+    {
+      "gauges": [
+        "FT-611",
+        "TT-559"
+      ],
+      "valve": "FV-357"
+    }
+  ],
+  "rows": 2,
+  "scene_id": "easy-8f77ef822417c539",
+  "schema_version": 1,
+  "seed": 10337994811882587449,
+  "show_readout": true,
+  "tier": "easy",
+  "valves": [
+    {
+      "slot": [
+        1,
+        2
+      ],
+      "state": "open",
+      "tag": "FV-342"
+    },
+    {
+      "slot": [
+        1,
+        3
+      ],
+      "state": "shut",
+      "tag": "FV-357"
+    }
+  ]
+}

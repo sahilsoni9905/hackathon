@@ -1,0 +1,11 @@
+{
+  "answer": [
+    "LT-277",
+    "PT-103"
+  ],
+  "answer_type": "tag_set",
+  "family": "F5",
+  "params": {
+    "valve": "FV-347"
+  }
+}
