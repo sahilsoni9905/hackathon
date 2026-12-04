@@ -44,6 +44,16 @@ LAMP_COLORS = ("green", "amber", "red")
 # Gauge readings are accepted within this many minor ticks (decision D4).
 ANSWER_TOLERANCE_TICKS = 0
 
+# Canvas / dial geometry (Pillow angles: 0 = 3 o'clock, clockwise positive).
+# Needle travels 270° clockwise from lower-left (min) through the top to lower-right (max).
+DIAL_START_DEG = 135.0
+DIAL_SWEEP_DEG = 270.0
+CELL_W = 220
+CELL_H = 260
+PANEL_MARGIN = 28
+PANEL_HEADER = 40
+RENDER_BUDGET_S = 1.0
+
 
 def derive_seed(master: int, index: int) -> int:
     """Deterministic per-scene seed from a master seed and an index."""

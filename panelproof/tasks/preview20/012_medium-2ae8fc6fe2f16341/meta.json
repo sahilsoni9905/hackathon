@@ -1,0 +1,9 @@
+{
+  "image_sha256": "d8be482c00f433077d4b09b1a180952db5d6c7704681314913933d38e5bc93e6",
+  "layout": "mimic",
+  "scene_id": "medium-2ae8fc6fe2f16341",
+  "schema_version": 1,
+  "seed": 3091998701668885313,
+  "show_readout": true,
+  "tier": "medium"
+}

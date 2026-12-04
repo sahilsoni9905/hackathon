@@ -1,0 +1,9 @@
+{
+  "image_sha256": "f200db6295af152ec66ba8ce52d21c74a69afae6f59325fb6a698355ba5bbda0",
+  "layout": "mimic",
+  "scene_id": "hard-ed722e24c0ca1382",
+  "schema_version": 1,
+  "seed": 17109788669722104706,
+  "show_readout": true,
+  "tier": "hard"
+}

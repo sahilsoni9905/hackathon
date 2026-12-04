@@ -1,0 +1,142 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 8,
+      "band_lo_ticks": 3,
+      "hi": 10,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        2,
+        3
+      ],
+      "tag": "PT-144",
+      "unit": "bar",
+      "value_ticks": 8
+    },
+    {
+      "band_hi_ticks": 8,
+      "band_lo_ticks": 0,
+      "hi": 16,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        0,
+        2
+      ],
+      "tag": "PT-190",
+      "unit": "bar",
+      "value_ticks": 9
+    },
+    {
+      "band_hi_ticks": 21,
+      "band_lo_ticks": 8,
+      "hi": 150,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        1
+      ],
+      "tag": "TT-509",
+      "unit": "degC",
+      "value_ticks": 10
+    },
+    {
+      "band_hi_ticks": 18,
+      "band_lo_ticks": 8,
+      "hi": 150,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        3
+      ],
+      "tag": "TT-523",
+      "unit": "degC",
+      "value_ticks": 1
+    },
+    {
+      "band_hi_ticks": 9,
+      "band_lo_ticks": 4,
+      "hi": 200,
+      "lo": 0,
+      "minor": 10,
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "TT-590",
+      "unit": "degC",
+      "value_ticks": 0
+    }
+  ],
+  "lamps": [
+    {
+      "color": "green",
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "XL-400"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        0,
+        3
+      ],
+      "tag": "XL-424"
+    },
+    {
+      "color": "amber",
+      "slot": [
+        2,
+        0
+      ],
+      "tag": "XL-489"
+    }
+  ],
+  "layout": "mimic",
+  "pipes": [
+    {
+      "gauges": [
+        "PT-144",
+        "TT-590"
+      ],
+      "valve": "FV-327"
+    },
+    {
+      "gauges": [
+        "PT-190",
+        "TT-523"
+      ],
+      "valve": "FV-378"
+    }
+  ],
+  "rows": 3,
+  "scene_id": "medium-2ae8fc6fe2f16341",
+  "schema_version": 1,
+  "seed": 3091998701668885313,
+  "show_readout": true,
+  "tier": "medium",
+  "valves": [
+    {
+      "slot": [
+        2,
+        1
+      ],
+      "state": "shut",
+      "tag": "FV-327"
+    },
+    {
+      "slot": [
+        0,
+        0
+      ],
+      "state": "shut",
+      "tag": "FV-378"
+    }
+  ]
+}

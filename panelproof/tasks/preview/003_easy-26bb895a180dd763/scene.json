@@ -1,0 +1,90 @@
+{
+  "cols": 4,
+  "gauges": [
+    {
+      "band_hi_ticks": 10,
+      "band_lo_ticks": 2,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        0,
+        0
+      ],
+      "tag": "LT-202",
+      "unit": "%",
+      "value_ticks": 18
+    },
+    {
+      "band_hi_ticks": 11,
+      "band_lo_ticks": 5,
+      "hi": 100,
+      "lo": 0,
+      "minor": 5,
+      "slot": [
+        1,
+        0
+      ],
+      "tag": "LT-297",
+      "unit": "%",
+      "value_ticks": 0
+    },
+    {
+      "band_hi_ticks": 5,
+      "band_lo_ticks": 0,
+      "hi": 10,
+      "lo": 0,
+      "minor": 1,
+      "slot": [
+        1,
+        2
+      ],
+      "tag": "PT-139",
+      "unit": "bar",
+      "value_ticks": 8
+    }
+  ],
+  "lamps": [
+    {
+      "color": "green",
+      "slot": [
+        0,
+        2
+      ],
+      "tag": "XL-457"
+    },
+    {
+      "color": "green",
+      "slot": [
+        0,
+        1
+      ],
+      "tag": "XL-479"
+    }
+  ],
+  "layout": "grid",
+  "pipes": [
+    {
+      "gauges": [
+        "LT-202"
+      ],
+      "valve": "FV-322"
+    }
+  ],
+  "rows": 2,
+  "scene_id": "easy-26bb895a180dd763",
+  "schema_version": 1,
+  "seed": 2790975414129776483,
+  "show_readout": true,
+  "tier": "easy",
+  "valves": [
+    {
+      "slot": [
+        1,
+        1
+      ],
+      "state": "open",
+      "tag": "FV-322"
+    }
+  ]
+}
