@@ -230,6 +230,9 @@ def generate_scene(seed: int, tier: str) -> Scene:
         t = _fresh_tag(rng, VALVE_PREFIX, used)
         used.add(t)
         valves.append(Valve(t, rng.choice(("open", "shut")), next(slot_iter)))
+    # Guarantee at least one shut valve so F5 (conditional piping) stays feasible.
+    if valves and not any(v.state == "shut" for v in valves):
+        valves[0] = Valve(valves[0].tag, "shut", valves[0].slot)
 
     lamps = []
     for _ in range(n_l):

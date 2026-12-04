@@ -1,0 +1,10 @@
+{
+  "answer": "LT-225",
+  "answer_type": "tag",
+  "family": "F6",
+  "params": {
+    "kind": "higher",
+    "tag_a": "LT-225",
+    "tag_b": "LT-252"
+  }
+}

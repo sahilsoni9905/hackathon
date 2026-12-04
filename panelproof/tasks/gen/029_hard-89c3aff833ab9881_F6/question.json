@@ -1,0 +1,9 @@
+{
+  "answer_type": "tag",
+  "family": "F6",
+  "question": "Between FT-624 and FT-642, which instrument shows the higher reading?",
+  "references": [
+    "FT-624",
+    "FT-642"
+  ]
+}
