@@ -4,38 +4,32 @@ Plan: [../plan.md](../plan.md). Updated: Sat 5 Dec 2026.
 
 | Phase | Status | Gate |
 |---|---|---|
-| 1 Foundation and scene graph | **DONE** (3 Dec) | `pytest tests/test_scene.py` green; CLI prints a scene |
-| 2 Renderer and manifest | **DONE** (5 Dec) | tests green; `make gen N=6`; 20-image visual review PASS |
-| 3 Oracle and questions | **DONE** (5 Dec) | tests green; `make gen N=30` spans F1–F6, zero oracle mismatches |
-| 4 Validation suite | not started | |
+| 1 Foundation and scene graph | **DONE** | scene tests green |
+| 2 Renderer and manifest | **DONE** | render tests + visual review PASS |
+| 3 Oracle and questions | **DONE** | `gen N=30` spans F1–F6 |
+| 4 Validation suite | **DONE** (5 Dec) | `make validate` GREEN; planted defects 100% caught |
 | 5 Generation at scale | not started | |
 | 6 Model evaluation | not started | |
 | 7 Packaging and submission | not started | |
 
-## Phase 1 — done
-- [x] Repo scaffold, `config.py`, `scene.py`, CLI `scene`
-- [x] 22 scene tests green (determinism, schema, tiers, slots, round-trip)
+## Phase 4 — done
+- [x] `validate.py` — V1–V8 offline checks (no network / no API keys)
+- [x] `pixelread.py` — independent needle / lamp / valve recovery from PNG + locations
+- [x] `mutate.py` — family-targeted one-field mutations + kill rate
+- [x] Evidence: `evidence/validation_report.json`, `validation_report.md`, `drop_log.json`
+- [x] CLI `validate` + `make validate`
 
-### Notes
-- Values stored as minor-tick indices; pipes in every layout; hard `readout_prob=0.5`.
-- **Phase 3 tweak:** sampler guarantees ≥1 shut valve so F5 stays feasible (still deterministic).
+### Phase 4 tests
+- [x] Planted-defect suite: wrong answer, leakage, tie/two-answers, occluded label, bad needle, duplicate image — **100% caught**
+- [x] Known-good batch: 0 false rejections
+- [x] Pixel re-reader agrees with scene on sampled panels
+- [x] Mutation kill rate ≥ 95% (batch aggregate 100% on gen-30)
+- [x] Deterministic reports; no network imports
 
-## Phase 2 — done
-- [x] Pillow renderer + manifest + `meta.json` image hash
-- [x] Bundled Roboto TTF; CLI gen; 20-image visual review PASS
+### Exit gate
+```
+validate: 30/30 passed, 0 dropped, mutation_kill_rate=100.00%
+validate: GREEN
+```
 
-## Phase 3 — done
-- [x] `oracle.py`: F1–F6 answers from the scene graph only
-- [x] `questions.py`: six families, preconditions (decline on empty/ambiguous), templates
-- [x] `package.py`: full task folder (`image`, `manifest`, `scene`, `question`, `answer`, `meta`)
-- [x] CLI `gen` writes full tasks; `--images-only` keeps Phase 2 preview mode
-- [x] Exit gate: `make gen N=30` → all six families, zero oracle disagreements
-
-### Phase 3 tests
-- [x] Golden oracle checks on hand-built scenes
-- [x] Decline on empty out-of-band / empty F5 set
-- [x] Answer-type schema; leakage lint; evidence references on panel
-- [x] Uniqueness brute-force; family coverage ≥ 90% over 300 mixed-tier scenes
-- [x] Batch of 30 spans F1–F6 with oracle recompute match
-
-## Next: Phase 4 — Validation suite (V1–V8)
+## Next: Phase 5 — 240 tasks + variation analysis

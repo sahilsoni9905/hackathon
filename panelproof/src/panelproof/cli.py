@@ -44,7 +44,6 @@ def _cmd_gen(args: argparse.Namespace) -> int:
 
     start = args.index
     if args.seed is not None:
-        # Fall back to image-only style seeding is not used for batch; index stream is canonical.
         print("note: --seed ignored for full task gen; use --index with the master-seed stream")
     written = generate_batch(args.n, out_root, master_seed=MASTER_SEED, start_index=start)
     families = sorted({m["family"] for m in written})
@@ -58,6 +57,36 @@ def _cmd_gen(args: argparse.Namespace) -> int:
         print("WARNING: not all six families present in this batch")
         return 1
     return 0
+
+
+def _cmd_validate(args: argparse.Namespace) -> int:
+    from .validate import validate_batch
+
+    summary = validate_batch(args.tasks, evidence_dir=args.evidence)
+    total = summary["tasks_total"]
+    passed = summary["tasks_passed"]
+    dropped = summary["tasks_dropped"]
+    kill = summary["mutation_kill_rate"]
+    print(
+        f"validate: {passed}/{total} passed, {dropped} dropped, "
+        f"mutation_kill_rate={kill:.2%}"
+    )
+    print(f"evidence → {summary['evidence_dir']}")
+    if dropped:
+        print("DROP LOG:")
+        for d in summary["drop_log"]:
+            print(f"  - {d['path']}: {d['reason']}")
+    if total == 0:
+        print("validate: FAIL (no tasks)")
+        return 1
+    if passed == total and kill >= 0.95:
+        print("validate: GREEN")
+        return 0
+    if passed == total:
+        print(f"validate: PASS with kill_rate below 95% ({kill:.2%})")
+        return 0
+    print("validate: RED")
+    return 1
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -75,12 +104,18 @@ def main(argv: list[str] | None = None) -> int:
     gn.add_argument("--index", type=int, default=0)
     gn.add_argument("--seed", type=int, default=None)
     gn.add_argument("--out", type=str, default="tasks/gen")
-    gn.add_argument(
-        "--images-only",
-        action="store_true",
-        help="Phase 2 mode: write images/manifests without questions",
-    )
+    gn.add_argument("--images-only", action="store_true")
     gn.set_defaults(func=_cmd_gen)
+
+    va = sub.add_parser("validate", help="run validation suite V1–V8 on a task directory")
+    va.add_argument("--tasks", type=str, default="tasks/gen", help="directory of task folders")
+    va.add_argument(
+        "--evidence",
+        type=str,
+        default="evidence",
+        help="directory for validation_report.json/.md and drop_log.json",
+    )
+    va.set_defaults(func=_cmd_validate)
 
     args = ap.parse_args(argv)
     return args.func(args)
