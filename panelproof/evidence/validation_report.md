@@ -7,7 +7,7 @@
 
 ## Drop log
 
-- `C:\Users\divya\AppData\Local\Temp\pytest-of-divya\pytest-0\test_planted_defects_all_caugh0\dup_batch\b` — V7_duplicate: duplicate image of C:\Users\divya\AppData\Local\Temp\pytest-of-divya\pytest-0\test_planted_defects_all_caugh0\dup_batch\a
+- `C:\Users\divya\AppData\Local\Temp\pytest-of-divya\pytest-5\test_planted_defects_all_caugh0\dup_batch\b` — V7_duplicate: duplicate image of C:\Users\divya\AppData\Local\Temp\pytest-of-divya\pytest-5\test_planted_defects_all_caugh0\dup_batch\a
 
 ## Per-task checks
 
@@ -29,6 +29,6 @@
 - V4_evidence: ok
 - V5_pixel: ok
 - V6_mutation: ok — kill_rate=1.00
-- V7_duplicate: FAIL — duplicate image of C:\Users\divya\AppData\Local\Temp\pytest-of-divya\pytest-0\test_planted_defects_all_caugh0\dup_batch\a
-- V7_duplicate: FAIL — duplicate scene of C:\Users\divya\AppData\Local\Temp\pytest-of-divya\pytest-0\test_planted_defects_all_caugh0\dup_batch\a
+- V7_duplicate: FAIL — duplicate image of C:\Users\divya\AppData\Local\Temp\pytest-of-divya\pytest-5\test_planted_defects_all_caugh0\dup_batch\a
+- V7_duplicate: FAIL — duplicate scene of C:\Users\divya\AppData\Local\Temp\pytest-of-divya\pytest-5\test_planted_defects_all_caugh0\dup_batch\a
 

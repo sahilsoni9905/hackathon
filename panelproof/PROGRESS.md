@@ -9,7 +9,7 @@ Plan: [../plan.md](../plan.md). Updated: Sat 5 Dec 2026.
 | 3 Oracle and questions | **DONE** | `gen N=30` spans F1–F6 |
 | 4 Validation suite | **DONE** | `make validate` on the 240-task set is GREEN; planted defects 100% caught |
 | 5 Generation at scale | **DONE** | 240 tasks, sample pack 24, variation report |
-| 6 Model evaluation | not started | |
+| 6 Model evaluation | **HARNESS DONE — live numbers pending** | baselines + scorecard built; a real model and the human baseline still need to run |
 | 7 Packaging and submission | not started | |
 
 ## Phase 4 — done
@@ -44,10 +44,39 @@ F6 “which reads higher” used to swap **tick indices**. A near-miss pair can 
 - [x] No answer value above 7.5% of the set; yes/no is 13/13
 - [x] Pipeline wall clock about **122s**
 
-```
-scale: 240 tasks, drop_rate=1.6%, tiers=80/80/80, families=40 each
-validate: 240/240 passed, 0 dropped, mutation_kill_rate=100.00%
-validate: GREEN
-```
+## Phase 6 — harness done, live numbers pending
 
-## Next: Phase 6 — model evaluation and scorecard
+Built and tested (no API key needed):
+
+- [x] `evaluate.py` — one prompt for every model, JSON reply `{"answer": ...}`
+- [x] Provider adapters for OpenAI-compatible and Anthropic (image input, JSON mode, refusal handling)
+- [x] Keys only from environment variables (`OPENAI_API_KEY`, `ANTHROPIC_API_KEY`); missing key gives a clear error
+- [x] Retries with backoff on 408/409/429/5xx and network errors; non-retryable errors reported once
+- [x] Minimum interval between calls (rate limiting)
+- [x] Response cache keyed by provider, task, image hash and prompt; second run makes zero API calls
+- [x] `--cache-only` replays saved replies with no network and no key
+- [x] Token counter and pre-run estimate; runs over 40 live calls need `--yes`
+- [x] `score.py` — parser, normalization, exact-match scoring; `"5 bar"` = `"5.0 bar"`; tag sets are order-free; D4 tolerance hook
+- [x] Refusals, parse failures, API errors and null "cannot read" answers are counted separately and never as wrong answers
+- [x] Error taxonomy: misread angle, tag confusion, wrong unit, missed link, state misread, spatial misread
+- [x] `report.py` — `evidence/scorecard.md` and `scorecard.json`, Wilson 95% intervals by family × tier, answer type and taxonomy; failure gallery (up to 8, spread across families)
+- [x] Baselines (on all 240 tasks, offline):
+
+| Baseline | Accuracy | 95% CI |
+|---|---|---|
+| oracle (reads the answer key) | 100.0% | 98.4–100.0% |
+| blind (question text + answer distribution, no image) | 15.4% | 11.4–20.5% |
+| majority (most common answer per family and type) | 17.1% | 12.8–22.4% |
+| random (uniform over observed answers per family and type) | 12.5% | 8.9–17.3% |
+
+- [x] Human baseline sheet generated: `evidence/human/sheet.md` and `evidence/human/answers.json` (20 tasks, blank)
+- [x] Tests: `tests/test_eval.py` (44 tests); full suite 109 passing
+
+Still open (needs your keys or your answers):
+
+- [ ] **Live model run** — set `OPENAI_API_KEY` or `ANTHROPIC_API_KEY`, then smoke test (`make eval PROVIDER=openai:<model>` or `--limit 36`), then the full 240
+- [ ] **Human baseline** — answer the 20 tasks in `evidence/human/answers.json` (use the sheet; `null` if unreadable), then `panelproof eval --provider human`
+- [ ] Cost estimate with real prices (`--price-in` / `--price-out`) before the full run
+- [ ] Final `make report` once live runs are saved, so the scorecard contains real model numbers
+
+## Next: finish Phase 6 live runs, then Phase 7 — packaging and submission

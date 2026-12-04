@@ -1,0 +1,32 @@
+{
+  "kind": "oracle",
+  "prompt_version": 1,
+  "remote": false,
+  "spec": "oracle",
+  "stats": {
+    "api_calls": 0,
+    "cache_hits": 0,
+    "failed_calls": 0,
+    "tasks": 240,
+    "tokens_in": 0,
+    "tokens_out": 0
+  },
+  "summary": {
+    "accuracy": 1.0,
+    "ci95": [
+      0.9842,
+      1.0
+    ],
+    "correct": 240,
+    "prose_wrapped": 0,
+    "scored": 240,
+    "statuses": {
+      "api_error": 0,
+      "parse_failure": 0,
+      "refusal": 0,
+      "scored": 240,
+      "unanswerable": 0
+    },
+    "tasks": 240
+  }
+}

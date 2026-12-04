@@ -1,0 +1,32 @@
+{
+  "kind": "majority",
+  "prompt_version": 1,
+  "remote": false,
+  "spec": "majority",
+  "stats": {
+    "api_calls": 0,
+    "cache_hits": 0,
+    "failed_calls": 0,
+    "tasks": 240,
+    "tokens_in": 0,
+    "tokens_out": 0
+  },
+  "summary": {
+    "accuracy": 0.1708,
+    "ci95": [
+      0.1285,
+      0.2235
+    ],
+    "correct": 41,
+    "prose_wrapped": 0,
+    "scored": 240,
+    "statuses": {
+      "api_error": 0,
+      "parse_failure": 0,
+      "refusal": 0,
+      "scored": 240,
+      "unanswerable": 0
+    },
+    "tasks": 240
+  }
+}

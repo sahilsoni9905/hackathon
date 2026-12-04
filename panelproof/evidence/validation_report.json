@@ -12,8 +12,8 @@
   "deterministic": true,
   "drop_log": [
     {
-      "path": "C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-0\\test_planted_defects_all_caugh0\\dup_batch\\b",
-      "reason": "V7_duplicate: duplicate image of C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-0\\test_planted_defects_all_caugh0\\dup_batch\\a"
+      "path": "C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-5\\test_planted_defects_all_caugh0\\dup_batch\\b",
+      "reason": "V7_duplicate: duplicate image of C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-5\\test_planted_defects_all_caugh0\\dup_batch\\a"
     }
   ],
   "mutation_kill_rate": 1.0,
@@ -65,7 +65,7 @@
       "drop_reason": null,
       "mutation_kill_rate": 1.0,
       "passed": true,
-      "path": "C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-0\\test_planted_defects_all_caugh0\\dup_batch\\a"
+      "path": "C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-5\\test_planted_defects_all_caugh0\\dup_batch\\a"
     },
     {
       "checks": [
@@ -106,19 +106,19 @@
         },
         {
           "check": "V7_duplicate",
-          "detail": "duplicate image of C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-0\\test_planted_defects_all_caugh0\\dup_batch\\a",
+          "detail": "duplicate image of C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-5\\test_planted_defects_all_caugh0\\dup_batch\\a",
           "passed": false
         },
         {
           "check": "V7_duplicate",
-          "detail": "duplicate scene of C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-0\\test_planted_defects_all_caugh0\\dup_batch\\a",
+          "detail": "duplicate scene of C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-5\\test_planted_defects_all_caugh0\\dup_batch\\a",
           "passed": false
         }
       ],
-      "drop_reason": "V7_duplicate: duplicate image of C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-0\\test_planted_defects_all_caugh0\\dup_batch\\a",
+      "drop_reason": "V7_duplicate: duplicate image of C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-5\\test_planted_defects_all_caugh0\\dup_batch\\a",
       "mutation_kill_rate": 1.0,
       "passed": false,
-      "path": "C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-0\\test_planted_defects_all_caugh0\\dup_batch\\b"
+      "path": "C:\\Users\\divya\\AppData\\Local\\Temp\\pytest-of-divya\\pytest-5\\test_planted_defects_all_caugh0\\dup_batch\\b"
     }
   ],
   "tasks_dropped": 1,

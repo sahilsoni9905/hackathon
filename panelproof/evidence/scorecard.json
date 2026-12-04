@@ -1,0 +1,1340 @@
+{
+  "gallery": [
+    {
+      "category": "wrong_unit",
+      "family": "F1",
+      "folder": "000_easy-c5aa926a125a36a9_F1",
+      "image": "failure_gallery/01_F1_easy.png",
+      "n": 1,
+      "predicted": [
+        7.0,
+        "bar"
+      ],
+      "question": "Report the current reading of TT-543, including the unit.",
+      "run": "blind",
+      "tier": "easy",
+      "truth": [
+        40.0,
+        "degc"
+      ]
+    },
+    {
+      "category": "tag_confusion",
+      "family": "F2",
+      "folder": "001_easy-a6fcb3c7c30c6aae_F2",
+      "image": "failure_gallery/02_F2_easy.png",
+      "n": 2,
+      "predicted": [
+        "PT-134",
+        "PT-143",
+        "PT-171",
+        "PT-195",
+        "TT-596"
+      ],
+      "question": "Which gauges are reading outside their painted tolerance band?",
+      "run": "blind",
+      "tier": "easy",
+      "truth": [
+        "FT-606",
+        "LT-288",
+        "PT-154",
+        "TT-522"
+      ]
+    },
+    {
+      "category": "state_misread",
+      "family": "F3",
+      "folder": "020_easy-953a20f6c991cdf8_F3",
+      "image": "failure_gallery/03_F3_easy.png",
+      "n": 3,
+      "predicted": 0,
+      "question": "How many valves are shut?",
+      "run": "blind",
+      "tier": "easy",
+      "truth": 1
+    },
+    {
+      "category": "spatial_misread",
+      "family": "F4",
+      "folder": "003_easy-26bb895a180dd763_F4",
+      "image": "failure_gallery/04_F4_easy.png",
+      "n": 4,
+      "predicted": "FV-311",
+      "question": "Name the instrument immediately below of XL-457.",
+      "run": "blind",
+      "tier": "easy",
+      "truth": "PT-139"
+    },
+    {
+      "category": "missed_link",
+      "family": "F5",
+      "folder": "004_easy-39b71451429dc26a_F5",
+      "image": "failure_gallery/05_F5_easy.png",
+      "n": 5,
+      "predicted": [
+        "PT-113"
+      ],
+      "question": "FV-347 is closed. List the gauges on its pipe that still read above zero.",
+      "run": "blind",
+      "tier": "easy",
+      "truth": [
+        "LT-277",
+        "PT-103"
+      ]
+    },
+    {
+      "category": "tag_confusion",
+      "family": "F6",
+      "folder": "041_easy-8f77ef822417c539_F6",
+      "image": "failure_gallery/06_F6_easy.png",
+      "n": 6,
+      "predicted": "yes",
+      "question": "Is tag TT-595 present among the instruments?",
+      "run": "blind",
+      "tier": "easy",
+      "truth": "no"
+    },
+    {
+      "category": "wrong_unit",
+      "family": "F1",
+      "folder": "018_easy-989a241c3b4932f8_F1",
+      "image": "failure_gallery/07_F1_easy.png",
+      "n": 7,
+      "predicted": [
+        65.0,
+        "m3/h"
+      ],
+      "question": "What does LT-212 read, with unit?",
+      "run": "blind",
+      "tier": "easy",
+      "truth": [
+        0.0,
+        "%"
+      ]
+    },
+    {
+      "category": "tag_confusion",
+      "family": "F2",
+      "folder": "019_easy-4186c512d679e7e5_F2",
+      "image": "failure_gallery/08_F2_easy.png",
+      "n": 8,
+      "predicted": [
+        "LT-219",
+        "LT-222",
+        "LT-264",
+        "TT-505",
+        "TT-521",
+        "TT-550",
+        "TT-567",
+        "TT-582"
+      ],
+      "question": "Name every instrument outside its tolerance band.",
+      "run": "blind",
+      "tier": "easy",
+      "truth": [
+        "FT-617",
+        "TT-519"
+      ]
+    }
+  ],
+  "master_seed": 20261203,
+  "runs": [
+    {
+      "by_answer_type": {
+        "integer": {
+          "accuracy": 0.375,
+          "ci95": [
+            0.2422,
+            0.5297
+          ],
+          "correct": 15,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "number_unit": {
+          "accuracy": 0.075,
+          "ci95": [
+            0.0258,
+            0.1986
+          ],
+          "correct": 3,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "tag": {
+          "accuracy": 0.0185,
+          "ci95": [
+            0.0033,
+            0.0977
+          ],
+          "correct": 1,
+          "prose_wrapped": 0,
+          "scored": 54,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 54,
+            "unanswerable": 0
+          },
+          "tasks": 54
+        },
+        "tag_set": {
+          "accuracy": 0.0625,
+          "ci95": [
+            0.027,
+            0.1381
+          ],
+          "correct": 5,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        },
+        "yes_no": {
+          "accuracy": 0.5,
+          "ci95": [
+            0.3206,
+            0.6794
+          ],
+          "correct": 13,
+          "prose_wrapped": 0,
+          "scored": 26,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 26,
+            "unanswerable": 0
+          },
+          "tasks": 26
+        }
+      },
+      "by_family": {
+        "F1": {
+          "accuracy": 0.075,
+          "ci95": [
+            0.0258,
+            0.1986
+          ],
+          "correct": 3,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F2": {
+          "accuracy": 0.075,
+          "ci95": [
+            0.0258,
+            0.1986
+          ],
+          "correct": 3,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F3": {
+          "accuracy": 0.375,
+          "ci95": [
+            0.2422,
+            0.5297
+          ],
+          "correct": 15,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F4": {
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.0876
+          ],
+          "correct": 0,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F5": {
+          "accuracy": 0.05,
+          "ci95": [
+            0.0138,
+            0.165
+          ],
+          "correct": 2,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F6": {
+          "accuracy": 0.35,
+          "ci95": [
+            0.2213,
+            0.5049
+          ],
+          "correct": 14,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        }
+      },
+      "by_tier": {
+        "easy": {
+          "accuracy": 0.2375,
+          "ci95": [
+            0.1576,
+            0.3414
+          ],
+          "correct": 19,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        },
+        "hard": {
+          "accuracy": 0.0875,
+          "ci95": [
+            0.043,
+            0.1698
+          ],
+          "correct": 7,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        },
+        "medium": {
+          "accuracy": 0.1375,
+          "ci95": [
+            0.0785,
+            0.2297
+          ],
+          "correct": 11,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        }
+      },
+      "kind": "blind",
+      "overall": {
+        "accuracy": 0.1542,
+        "ci95": [
+          0.114,
+          0.2053
+        ],
+        "correct": 37,
+        "prose_wrapped": 0,
+        "scored": 240,
+        "statuses": {
+          "api_error": 0,
+          "parse_failure": 0,
+          "refusal": 0,
+          "scored": 240,
+          "unanswerable": 0
+        },
+        "tasks": 240
+      },
+      "spec": "blind",
+      "stats": {
+        "api_calls": 0,
+        "cache_hits": 0,
+        "failed_calls": 0,
+        "tasks": 240,
+        "tokens_in": 0,
+        "tokens_out": 0
+      },
+      "taxonomy": {
+        "misread_angle": 21,
+        "missed_link": 38,
+        "other": 0,
+        "spatial_misread": 40,
+        "state_misread": 25,
+        "tag_confusion": 49,
+        "wrong_unit": 30
+      }
+    },
+    {
+      "by_answer_type": {
+        "integer": {
+          "accuracy": 0.45,
+          "ci95": [
+            0.3071,
+            0.6017
+          ],
+          "correct": 18,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "number_unit": {
+          "accuracy": 0.1,
+          "ci95": [
+            0.0396,
+            0.2305
+          ],
+          "correct": 4,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "tag": {
+          "accuracy": 0.0556,
+          "ci95": [
+            0.0191,
+            0.1511
+          ],
+          "correct": 3,
+          "prose_wrapped": 0,
+          "scored": 54,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 54,
+            "unanswerable": 0
+          },
+          "tasks": 54
+        },
+        "tag_set": {
+          "accuracy": 0.0375,
+          "ci95": [
+            0.0128,
+            0.1045
+          ],
+          "correct": 3,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        },
+        "yes_no": {
+          "accuracy": 0.5,
+          "ci95": [
+            0.3206,
+            0.6794
+          ],
+          "correct": 13,
+          "prose_wrapped": 0,
+          "scored": 26,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 26,
+            "unanswerable": 0
+          },
+          "tasks": 26
+        }
+      },
+      "by_family": {
+        "F1": {
+          "accuracy": 0.1,
+          "ci95": [
+            0.0396,
+            0.2305
+          ],
+          "correct": 4,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F2": {
+          "accuracy": 0.025,
+          "ci95": [
+            0.0044,
+            0.1288
+          ],
+          "correct": 1,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F3": {
+          "accuracy": 0.45,
+          "ci95": [
+            0.3071,
+            0.6017
+          ],
+          "correct": 18,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F4": {
+          "accuracy": 0.05,
+          "ci95": [
+            0.0138,
+            0.165
+          ],
+          "correct": 2,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F5": {
+          "accuracy": 0.05,
+          "ci95": [
+            0.0138,
+            0.165
+          ],
+          "correct": 2,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F6": {
+          "accuracy": 0.35,
+          "ci95": [
+            0.2213,
+            0.5049
+          ],
+          "correct": 14,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        }
+      },
+      "by_tier": {
+        "easy": {
+          "accuracy": 0.1125,
+          "ci95": [
+            0.0603,
+            0.2002
+          ],
+          "correct": 9,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        },
+        "hard": {
+          "accuracy": 0.125,
+          "ci95": [
+            0.0693,
+            0.215
+          ],
+          "correct": 10,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        },
+        "medium": {
+          "accuracy": 0.275,
+          "ci95": [
+            0.1892,
+            0.3814
+          ],
+          "correct": 22,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        }
+      },
+      "kind": "majority",
+      "overall": {
+        "accuracy": 0.1708,
+        "ci95": [
+          0.1285,
+          0.2235
+        ],
+        "correct": 41,
+        "prose_wrapped": 0,
+        "scored": 240,
+        "statuses": {
+          "api_error": 0,
+          "parse_failure": 0,
+          "refusal": 0,
+          "scored": 240,
+          "unanswerable": 0
+        },
+        "tasks": 240
+      },
+      "spec": "majority",
+      "stats": {
+        "api_calls": 0,
+        "cache_hits": 0,
+        "failed_calls": 0,
+        "tasks": 240,
+        "tokens_in": 0,
+        "tokens_out": 0
+      },
+      "taxonomy": {
+        "misread_angle": 23,
+        "missed_link": 38,
+        "other": 0,
+        "spatial_misread": 37,
+        "state_misread": 22,
+        "tag_confusion": 53,
+        "wrong_unit": 26
+      }
+    },
+    {
+      "by_answer_type": {
+        "integer": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.9124,
+            1.0
+          ],
+          "correct": 40,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "number_unit": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.9124,
+            1.0
+          ],
+          "correct": 40,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "tag": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.9336,
+            1.0
+          ],
+          "correct": 54,
+          "prose_wrapped": 0,
+          "scored": 54,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 54,
+            "unanswerable": 0
+          },
+          "tasks": 54
+        },
+        "tag_set": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.9542,
+            1.0
+          ],
+          "correct": 80,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        },
+        "yes_no": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.8713,
+            1.0
+          ],
+          "correct": 26,
+          "prose_wrapped": 0,
+          "scored": 26,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 26,
+            "unanswerable": 0
+          },
+          "tasks": 26
+        }
+      },
+      "by_family": {
+        "F1": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.9124,
+            1.0
+          ],
+          "correct": 40,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F2": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.9124,
+            1.0
+          ],
+          "correct": 40,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F3": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.9124,
+            1.0
+          ],
+          "correct": 40,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F4": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.9124,
+            1.0
+          ],
+          "correct": 40,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F5": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.9124,
+            1.0
+          ],
+          "correct": 40,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F6": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.9124,
+            1.0
+          ],
+          "correct": 40,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        }
+      },
+      "by_tier": {
+        "easy": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.9542,
+            1.0
+          ],
+          "correct": 80,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        },
+        "hard": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.9542,
+            1.0
+          ],
+          "correct": 80,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        },
+        "medium": {
+          "accuracy": 1.0,
+          "ci95": [
+            0.9542,
+            1.0
+          ],
+          "correct": 80,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        }
+      },
+      "kind": "oracle",
+      "overall": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.9842,
+          1.0
+        ],
+        "correct": 240,
+        "prose_wrapped": 0,
+        "scored": 240,
+        "statuses": {
+          "api_error": 0,
+          "parse_failure": 0,
+          "refusal": 0,
+          "scored": 240,
+          "unanswerable": 0
+        },
+        "tasks": 240
+      },
+      "spec": "oracle",
+      "stats": {
+        "api_calls": 0,
+        "cache_hits": 0,
+        "failed_calls": 0,
+        "tasks": 240,
+        "tokens_in": 0,
+        "tokens_out": 0
+      },
+      "taxonomy": {
+        "misread_angle": 0,
+        "missed_link": 0,
+        "other": 0,
+        "spatial_misread": 0,
+        "state_misread": 0,
+        "tag_confusion": 0,
+        "wrong_unit": 0
+      }
+    },
+    {
+      "by_answer_type": {
+        "integer": {
+          "accuracy": 0.3,
+          "ci95": [
+            0.1807,
+            0.4543
+          ],
+          "correct": 12,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "number_unit": {
+          "accuracy": 0.025,
+          "ci95": [
+            0.0044,
+            0.1288
+          ],
+          "correct": 1,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "tag": {
+          "accuracy": 0.037,
+          "ci95": [
+            0.0102,
+            0.1254
+          ],
+          "correct": 2,
+          "prose_wrapped": 0,
+          "scored": 54,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 54,
+            "unanswerable": 0
+          },
+          "tasks": 54
+        },
+        "tag_set": {
+          "accuracy": 0.0125,
+          "ci95": [
+            0.0022,
+            0.0675
+          ],
+          "correct": 1,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        },
+        "yes_no": {
+          "accuracy": 0.5385,
+          "ci95": [
+            0.3546,
+            0.7124
+          ],
+          "correct": 14,
+          "prose_wrapped": 0,
+          "scored": 26,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 26,
+            "unanswerable": 0
+          },
+          "tasks": 26
+        }
+      },
+      "by_family": {
+        "F1": {
+          "accuracy": 0.025,
+          "ci95": [
+            0.0044,
+            0.1288
+          ],
+          "correct": 1,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F2": {
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.0876
+          ],
+          "correct": 0,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F3": {
+          "accuracy": 0.3,
+          "ci95": [
+            0.1807,
+            0.4543
+          ],
+          "correct": 12,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F4": {
+          "accuracy": 0.0,
+          "ci95": [
+            0.0,
+            0.0876
+          ],
+          "correct": 0,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F5": {
+          "accuracy": 0.025,
+          "ci95": [
+            0.0044,
+            0.1288
+          ],
+          "correct": 1,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        },
+        "F6": {
+          "accuracy": 0.4,
+          "ci95": [
+            0.2635,
+            0.554
+          ],
+          "correct": 16,
+          "prose_wrapped": 0,
+          "scored": 40,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 40,
+            "unanswerable": 0
+          },
+          "tasks": 40
+        }
+      },
+      "by_tier": {
+        "easy": {
+          "accuracy": 0.075,
+          "ci95": [
+            0.0348,
+            0.1541
+          ],
+          "correct": 6,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        },
+        "hard": {
+          "accuracy": 0.0875,
+          "ci95": [
+            0.043,
+            0.1698
+          ],
+          "correct": 7,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        },
+        "medium": {
+          "accuracy": 0.2125,
+          "ci95": [
+            0.1371,
+            0.3142
+          ],
+          "correct": 17,
+          "prose_wrapped": 0,
+          "scored": 80,
+          "statuses": {
+            "api_error": 0,
+            "parse_failure": 0,
+            "refusal": 0,
+            "scored": 80,
+            "unanswerable": 0
+          },
+          "tasks": 80
+        }
+      },
+      "kind": "random",
+      "overall": {
+        "accuracy": 0.125,
+        "ci95": [
+          0.089,
+          0.1728
+        ],
+        "correct": 30,
+        "prose_wrapped": 0,
+        "scored": 240,
+        "statuses": {
+          "api_error": 0,
+          "parse_failure": 0,
+          "refusal": 0,
+          "scored": 240,
+          "unanswerable": 0
+        },
+        "tasks": 240
+      },
+      "spec": "random",
+      "stats": {
+        "api_calls": 0,
+        "cache_hits": 0,
+        "failed_calls": 0,
+        "tasks": 240,
+        "tokens_in": 0,
+        "tokens_out": 0
+      },
+      "taxonomy": {
+        "misread_angle": 23,
+        "missed_link": 39,
+        "other": 0,
+        "spatial_misread": 39,
+        "state_misread": 28,
+        "tag_confusion": 48,
+        "wrong_unit": 33
+      }
+    }
+  ],
+  "statuses": [
+    "scored",
+    "refusal",
+    "parse_failure",
+    "api_error",
+    "unanswerable"
+  ],
+  "task_set": "tasks/full",
+  "tasks": 240
+}
